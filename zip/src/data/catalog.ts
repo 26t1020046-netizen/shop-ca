@@ -1,17 +1,24 @@
 import type { CartItem, Product, StrainCategory } from '../types';
 
+import heroBannerImg from '../assets/images/hero_guppy_banner_1798552237975.jpg';
+import blueGrassImg from '../assets/images/blue_grass_guppy_1798552238169.jpg';
+import redDragonImg from '../assets/images/red_dragon_guppy_1798552237909.jpg';
+import yellowCobraImg from '../assets/images/yellow_cobra_guppy_1798552239348.jpg';
+import fullRedImg from '../assets/images/full_red_guppy_1798552238473.jpg';
+import koiGuppyImg from '../assets/images/koi_guppy_closeup_1798552238773.jpg';
+
 export const IMAGES = {
-  heroBanner: '/src/assets/images/hero_guppy_banner_1798552237975.jpg',
-  blueGrass: '/src/assets/images/blue_grass_guppy_1798552238169.jpg',
-  redDragon: '/src/assets/images/red_dragon_guppy_1798552237909.jpg',
-  yellowCobra: '/src/assets/images/yellow_cobra_guppy_1798552239348.jpg',
-  moscowBlue: '/src/assets/images/blue_grass_guppy_1798552238169.jpg',
-  fullRed: '/src/assets/images/full_red_guppy_1798552238473.jpg',
-  koiGuppy: '/src/assets/images/koi_guppy_closeup_1798552238773.jpg',
-  dumboEar: '/src/assets/images/koi_guppy_closeup_1798552238773.jpg',
-  albino: '/src/assets/images/full_red_guppy_1798552238473.jpg',
-  accessories: '/src/assets/images/hero_guppy_banner_1798552237975.jpg',
-  showroom: '/src/assets/images/hero_guppy_banner_1798552237975.jpg',
+  heroBanner: heroBannerImg,
+  blueGrass: blueGrassImg,
+  redDragon: redDragonImg,
+  yellowCobra: yellowCobraImg,
+  moscowBlue: blueGrassImg,
+  fullRed: fullRedImg,
+  koiGuppy: koiGuppyImg,
+  dumboEar: koiGuppyImg,
+  albino: fullRedImg,
+  accessories: heroBannerImg,
+  showroom: heroBannerImg,
 };
 
 export const STRAIN_CATEGORIES: StrainCategory[] = [
