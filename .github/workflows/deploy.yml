@@ -31,7 +31,7 @@ jobs:
 
       - name: Cai dat thu vien
         working-directory: ./zip
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Xay dung website
         working-directory: ./zip
