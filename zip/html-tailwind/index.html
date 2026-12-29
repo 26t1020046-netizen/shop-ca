@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GUPPY WORLD – Thế Giới Cá Bảy Màu Thuần Chủng</title>
+  <meta name="description" content="Cửa hàng cá bảy màu Guppy thuần chủng và phụ kiện thủy sinh chuyên nghiệp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Alata&family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body min-h-screen flex flex-col pb-20 md:pb-0">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <!-- Mobile Header -->
+    <div class="md:hidden px-4 py-3 flex flex-col gap-2">
+      <div class="flex items-center justify-between gap-2">
+        <a href="index.html" class="flex items-center gap-1.5">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M22 24C26 17 34 14 42 15C44 20 44 28 42 33C34 34 26 31 22 24Z" fill="#087EBA" />
+            <path d="M25 24C29 19 35 17 41 18C42 22 42 26 41 30C35 31 29 29 25 24Z" fill="#14B8A6" />
+            <path d="M29 24C32 21 37 20 41 21C41.5 23 41.5 25 41 27C37 28 32 27 29 24Z" fill="#FB923C" />
+            <ellipse cx="15" cy="24" rx="10" ry="6" fill="#12304A" />
+            <circle cx="9.5" cy="22.5" r="1.5" fill="#FFFFFF" />
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-base font-bold text-deep-navy leading-none">GUPPY WORLD</span>
+            <span class="font-label text-[10px] font-semibold text-light-secondary">THE WORLD OF GUPPY FISH</span>
+          </div>
+        </a>
+        <div class="flex items-center gap-1.5">
+          <button type="button" onclick="window.gwOpenAuthModal('login')" aria-label="Tài khoản" class="w-9 h-9 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface">
+            <span class="material-symbols-outlined text-xl">person</span>
+          </button>
+          <a href="gio-hang.html" aria-label="Giỏ hàng" class="relative w-9 h-9 rounded-full bg-light-primary text-white flex items-center justify-center">
+            <span class="material-symbols-outlined text-xl">shopping_bag</span>
+            <span data-cart-badge class="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-coral-orange text-deep-navy font-label text-[11px] font-semibold flex items-center justify-center tabular-nums">3</span>
+          </a>
+        </div>
+      </div>
+      <form data-gw-search-form>
+        <label class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-base">search</span>
+          <input type="search" placeholder="Tìm Blue Grass, Full Red, phụ kiện..." class="w-full pl-9 pr-4 py-2 rounded-full bg-light-surface-container border border-light-outline-variant text-sm focus:outline-none focus:border-ocean-blue" />
+        </label>
+      </form>
+    </div>
+
+    <!-- Desktop Header -->
+    <div class="hidden md:block">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-6">
+        <a href="index.html" class="flex items-center gap-2 shrink-0">
+          <svg class="w-11 h-11 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M22 24C26 17 34 14 42 15C44 20 44 28 42 33C34 34 26 31 22 24Z" fill="#087EBA" />
+            <path d="M25 24C29 19 35 17 41 18C42 22 42 26 41 30C35 31 29 29 25 24Z" fill="#14B8A6" />
+            <path d="M29 24C32 21 37 20 41 21C41.5 23 41.5 25 41 27C37 28 32 27 29 24Z" fill="#FB923C" />
+            <ellipse cx="15" cy="24" rx="10" ry="6" fill="#12304A" />
+            <path d="M12 18C14 14 19 13 22 17" fill="#14B8A6" />
+            <circle cx="9.5" cy="22.5" r="1.5" fill="#FFFFFF" />
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-xl font-bold text-deep-navy tracking-tight leading-none">GUPPY WORLD</span>
+            <span class="font-label text-xs font-semibold text-light-secondary mt-0.5">THE WORLD OF GUPPY FISH</span>
+          </div>
+        </a>
+
+        <form data-gw-search-form class="flex-1 max-w-md">
+          <label class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant text-xl">search</span>
+            <input type="search" placeholder="Tìm Blue Grass, Red Dragon, Full Red, phụ kiện..." class="w-full pl-11 pr-4 py-2.5 rounded-full bg-light-surface-container border border-light-outline-variant text-sm focus:outline-none focus:bg-white focus:border-ocean-blue focus:ring-1 focus:ring-ocean-blue" />
+          </label>
+        </form>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <div id="gw-auth-area" class="flex items-center gap-2"></div>
+          <a href="gio-hang.html" class="relative inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-light-primary text-white font-label font-semibold text-sm hover:bg-ocean-blue transition-colors whitespace-nowrap">
+            <span class="material-symbols-outlined text-base">shopping_bag</span>
+            <span>Giỏ hàng</span>
+            <span data-cart-badge class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-coral-orange text-deep-navy font-label text-xs font-semibold tabular-nums">3</span>
+          </a>
+        </div>
+      </div>
+
+      <nav aria-label="Điều hướng chính" class="border-t border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+          <ul class="flex items-center gap-8">
+            <li><a href="index.html" aria-current="page" class="inline-flex items-center py-3 border-b-2 border-light-primary text-light-primary font-label font-semibold text-sm">Trang chủ</a></li>
+            <li><a href="san-pham.html" class="inline-flex items-center py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label font-semibold text-sm">Sản phẩm</a></li>
+            <li><a href="gioi-thieu.html" class="inline-flex items-center py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label font-semibold text-sm">Giới thiệu</a></li>
+            <li><a href="lien-he.html" class="inline-flex items-center py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label font-semibold text-sm">Liên hệ</a></li>
+          </ul>
+          <span class="text-sm text-light-on-surface-variant hidden lg:inline">Giao cá sống khỏe toàn quốc • Bảo hành 100%</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- HERO -->
+    <section class="max-w-7xl mx-auto px-4 md:px-6 pt-4 md:pt-6 pb-6 md:pb-8">
+      <div class="relative rounded-3xl overflow-hidden bg-deep-navy min-h-[220px] md:min-h-[420px] flex items-end md:items-center">
+        <img src="assets/images/hero-banner.jpg" alt="Cá bảy màu Guppy thuần chủng bơi trong hồ thủy sinh" class="absolute inset-0 w-full h-full object-cover" />
+        <div class="absolute inset-0 hero-overlay-mobile md:hidden"></div>
+        <div class="absolute inset-0 hero-overlay-desktop hidden md:block"></div>
+        <div class="relative z-10 max-w-2xl p-5 md:p-10 flex flex-col gap-2 md:gap-4">
+          <span class="inline-flex self-start items-center gap-1 px-3 py-1 rounded-full bg-aqua-teal text-deep-navy font-label font-semibold text-xs">
+            <span class="material-symbols-outlined text-sm hidden md:inline">verified</span>
+            Trại cá thuần chủng chuẩn quốc tế
+          </span>
+          <h1 class="font-headline font-bold text-3xl md:text-5xl text-white leading-tight">
+            Tinh Hoa Cá Bảy Màu Guppy Thuần Chủng
+          </h1>
+          <p class="text-sm md:text-base text-soft-slate max-w-xl">
+            Tuyển chọn hơn 20 dòng cá Guppy cao cấp từ Blue Grass, Red Dragon đến Full Red, đóng gói oxy chuẩn quy trình và bảo hành sống khỏe tận tay người chơi.
+          </p>
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="san-pham.html" class="inline-flex items-center gap-2 px-5 md:px-6 py-2.5 md:py-3 rounded-full bg-coral-orange text-deep-navy font-label font-semibold text-sm hover:bg-white transition-colors">
+              <span>Khám phá bộ sưu tập</span>
+              <span class="material-symbols-outlined text-base">arrow_forward</span>
+            </a>
+            <a href="gioi-thieu.html" class="hidden md:inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white/15 border border-white/40 text-white font-label font-semibold text-sm hover:bg-white/25 transition-colors">
+              Tham quan showroom
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DANH MỤC DÒNG CÁ -->
+    <section class="max-w-7xl mx-auto px-4 md:px-6 pb-10 md:pb-14">
+      <div class="flex items-end justify-between gap-4 mb-5">
+        <div>
+          <h2 class="font-headline font-bold text-2xl md:text-3xl text-deep-navy">Danh Mục Dòng Cá Guppy</h2>
+          <p class="text-sm text-light-on-surface-variant hidden md:block">8 dòng cá bảy màu được giới chơi cá cảnh săn đón nhất</p>
+        </div>
+        <a href="san-pham.html" class="inline-flex items-center gap-1 text-light-primary font-label font-semibold text-sm hover:underline shrink-0">
+          <span>Xem tất cả</span>
+          <span class="material-symbols-outlined text-base">chevron_right</span>
+        </a>
+      </div>
+
+      <div id="home-strains-grid" class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4"></div>
+    </section>
+
+    <!-- SẢN PHẨM NỔI BẬT -->
+    <section class="max-w-7xl mx-auto px-4 md:px-6 pb-10 md:pb-14">
+      <div class="flex items-end justify-between gap-4 mb-5">
+        <div>
+          <h2 class="font-headline font-bold text-2xl md:text-3xl text-deep-navy">Sản Phẩm Nổi Bật</h2>
+          <p class="text-sm text-light-on-surface-variant hidden md:block">Cá giống tuyển chọn vây to, form chuẩn, màu sắc rực rỡ</p>
+        </div>
+        <a href="san-pham.html" class="text-light-primary font-label font-semibold text-sm hover:underline shrink-0">Xem thêm</a>
+      </div>
+      <div id="home-featured-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6 items-stretch"></div>
+    </section>
+
+    <!-- CÁ BÁN CHẠY -->
+    <section class="bg-light-surface-container py-10 md:py-14 border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 md:px-6">
+        <div class="flex items-end justify-between gap-4 mb-5">
+          <div>
+            <h2 class="font-headline font-bold text-2xl md:text-3xl text-deep-navy">Cá Bán Chạy Nhất</h2>
+            <p class="text-sm text-light-on-surface-variant hidden md:block">Những dòng Guppy dễ nuôi, sinh sản khỏe được khách hàng đặt nhiều nhất tuần qua</p>
+          </div>
+          <a href="san-pham.html" class="text-light-primary font-label font-semibold text-sm hover:underline shrink-0">Xem bảng xếp hạng</a>
+        </div>
+        <div id="home-bestseller-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6 items-stretch"></div>
+      </div>
+    </section>
+
+    <!-- CÁ MỚI VỀ & PHỤ KIỆN -->
+    <section class="max-w-7xl mx-auto px-4 md:px-6 py-10 md:py-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 flex flex-col gap-5">
+        <div class="flex items-end justify-between">
+          <div>
+            <h2 class="font-headline font-bold text-2xl md:text-3xl text-deep-navy">Cá Mới Về Tuần Này</h2>
+            <p class="text-sm text-light-on-surface-variant">Đợt cá nhập trại mới đã dưỡng khỏe 14 ngày</p>
+          </div>
+          <a href="san-pham.html?sort=newest" class="text-light-primary font-label font-semibold text-sm hover:underline">Xem tất cả</a>
+        </div>
+        <div id="home-new-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+      </div>
+
+      <div class="lg:col-span-5 bg-white rounded-3xl border border-light-outline-variant p-6 flex flex-col gap-4">
+        <div>
+          <span class="inline-flex px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label font-semibold text-xs mb-1">Phụ kiện chuyên dụng</span>
+          <h2 class="font-headline font-bold text-2xl text-deep-navy">Phụ Kiện Nuôi Cá Guppy</h2>
+        </div>
+        <div class="overflow-hidden rounded-xl aspect-[4/3] bg-light-surface-container">
+          <img src="assets/images/hero-banner.jpg" alt="Phụ kiện nuôi cá Guppy" class="w-full h-full object-cover" />
+        </div>
+        <ul class="flex flex-col gap-2 divide-y divide-light-outline-variant text-sm">
+          <li class="pt-2 flex items-center justify-between gap-2">
+            <a href="chi-tiet-san-pham.html?id=acc-inve-food" class="hover:text-light-primary">Cám Inve Thái 5/8 tăng màu (100g)</a>
+            <span class="font-mono text-light-primary tabular-nums shrink-0">65.000đ</span>
+          </li>
+          <li class="pt-2 flex items-center justify-between gap-2">
+            <a href="chi-tiet-san-pham.html?id=acc-bio-filter" class="hover:text-light-primary">Lọc Bio Vi Sinh đôi cho hồ Guppy</a>
+            <span class="font-mono text-light-primary tabular-nums shrink-0">85.000đ</span>
+          </li>
+          <li class="pt-2 flex items-center justify-between gap-2">
+            <a href="chi-tiet-san-pham.html?id=acc-glass-tank" class="hover:text-light-primary">Hồ kính siêu trong 30x20x25cm</a>
+            <span class="font-mono text-light-primary tabular-nums shrink-0">290.000đ</span>
+          </li>
+        </ul>
+        <a href="san-pham.html?strain=accessory" class="w-full text-center py-3 rounded-full bg-light-surface-container text-deep-navy font-label font-semibold text-sm hover:bg-light-surface-container-high transition-colors">
+          Xem toàn bộ phụ kiện
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-deep-navy text-white mt-auto hidden md:block">
+    <div class="max-w-7xl mx-auto px-6 py-14 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="flex flex-col gap-4">
+        <div class="flex items-center gap-2">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M22 24C26 17 34 14 42 15C44 20 44 28 42 33C34 34 26 31 22 24Z" fill="#087EBA" />
+            <path d="M25 24C29 19 35 17 41 18C42 22 42 26 41 30C35 31 29 29 25 24Z" fill="#14B8A6" />
+            <path d="M29 24C32 21 37 20 41 21C41.5 23 41.5 25 41 27C37 28 32 27 29 24Z" fill="#FB923C" />
+            <ellipse cx="15" cy="24" rx="10" ry="6" fill="#FFFFFF" />
+            <circle cx="9.5" cy="22.5" r="1.5" fill="#12304A" />
+          </svg>
+          <span class="font-headline text-xl font-bold">GUPPY WORLD</span>
+        </div>
+        <p class="text-sm text-soft-slate">Hệ thống trại giống và cửa hàng cá cảnh bảy màu thuần chủng hàng đầu Việt Nam.</p>
+      </div>
+      <div class="flex flex-col gap-2">
+        <h3 class="font-title font-semibold text-base">Dòng Cá Phổ Biến</h3>
+        <ul class="flex flex-col gap-1.5 text-sm text-soft-slate">
+          <li><a href="san-pham.html?strain=Blue%20Grass" class="hover:text-white">Blue Grass &amp; Red Dragon</a></li>
+          <li><a href="san-pham.html?strain=Full%20Red" class="hover:text-white">Full Red &amp; Moscow Blue</a></li>
+          <li><a href="san-pham.html?strain=Koi%20Guppy" class="hover:text-white">Koi Guppy &amp; Dumbo Ear</a></li>
+          <li><a href="san-pham.html?strain=Yellow%20Cobra" class="hover:text-white">Yellow Cobra &amp; Albino</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-2">
+        <h3 class="font-title font-semibold text-base">Liên Kết Nhanh</h3>
+        <ul class="flex flex-col gap-1.5 text-sm text-soft-slate">
+          <li><a href="gioi-thieu.html" class="hover:text-white">Về GUPPY WORLD</a></li>
+          <li><a href="gio-hang.html" class="hover:text-white">Giỏ hàng của bạn</a></li>
+          <li><a href="thanh-toan.html" class="hover:text-white">Thanh toán &amp; Vận chuyển</a></li>
+          <li><a href="lien-he.html" class="hover:text-white">Liên hệ tư vấn</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-2">
+        <h3 class="font-title font-semibold text-base">Thông Tin Cửa Hàng</h3>
+        <ul class="flex flex-col gap-1.5 text-sm text-soft-slate">
+          <li>248 Nguyễn Thị Minh Khai, Q.3, TP.HCM</li>
+          <li>Hotline: 0909 868 686</li>
+          <li>Email: hello@guppyworld.vn</li>
+          <li>Mở cửa: 08:30 – 21:00 (Thứ 2 – CN)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/15 py-4 text-center text-sm text-soft-slate">
+      © 2026 GUPPY WORLD – THE WORLD OF GUPPY FISH. Bảo lưu mọi quyền.
+    </div>
+  </footer>
+
+  <!-- MOBILE BOTTOM NAV -->
+  <nav aria-label="Điều hướng di động" class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-light-outline-variant grid grid-cols-5 py-2">
+    <a href="index.html" aria-current="page" class="flex flex-col items-center gap-0.5 text-light-primary">
+      <span class="material-symbols-outlined text-xl">home</span>
+      <span class="font-label text-[11px] font-semibold">Trang chủ</span>
+    </a>
+    <a href="san-pham.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-xl">grid_view</span>
+      <span class="font-label text-[11px] font-semibold">Sản phẩm</span>
+    </a>
+    <a href="gio-hang.html" class="relative flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-xl">shopping_bag</span>
+      <span data-cart-badge class="absolute -top-0.5 right-4 min-w-4 h-4 px-1 rounded-full bg-coral-orange text-deep-navy text-[10px] font-semibold flex items-center justify-center tabular-nums">3</span>
+      <span class="font-label text-[11px] font-semibold">Giỏ hàng</span>
+    </a>
+    <a href="gioi-thieu.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-xl">storefront</span>
+      <span class="font-label text-[11px] font-semibold">Giới thiệu</span>
+    </a>
+    <a href="lien-he.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-xl">call</span>
+      <span class="font-label text-[11px] font-semibold">Liên hệ</span>
+    </a>
+  </nav>
+
+  <script>
+    const strains = [
+      { id: 'Blue Grass', count: 14, img: window.GW_IMAGES.blueGrass },
+      { id: 'Red Dragon', count: 11, img: window.GW_IMAGES.redDragon },
+      { id: 'Yellow Cobra', count: 9, img: window.GW_IMAGES.yellowCobra },
+      { id: 'Moscow Blue', count: 8, img: window.GW_IMAGES.moscowBlue },
+      { id: 'Full Red', count: 16, img: window.GW_IMAGES.fullRed },
+      { id: 'Koi Guppy', count: 12, img: window.GW_IMAGES.koiGuppy },
+      { id: 'Dumbo Ear', count: 10, img: window.GW_IMAGES.dumboEar },
+      { id: 'Albino Guppy', count: 7, img: window.GW_IMAGES.albino },
+    ];
+
+    document.getElementById('home-strains-grid').innerHTML = strains
+      .map(
+        (s) =>
+          `<a href="san-pham.html?strain=${encodeURIComponent(s.id)}" class="group bg-white rounded-2xl border border-light-outline-variant p-3 md:p-4 hover:border-ocean-blue transition-colors flex items-center gap-3">` +
+          `<img src="${s.img}" alt="${s.id}" referrerpolicy="no-referrer" class="w-12 h-12 md:w-16 md:h-16 rounded-xl object-cover shrink-0" />` +
+          `<div class="min-w-0"><h3 class="font-title font-semibold text-sm md:text-base text-deep-navy group-hover:text-light-primary truncate">${s.id}</h3>` +
+          `<p class="text-xs md:text-sm text-light-on-surface-variant">${s.count} sản phẩm</p></div></a>`
+      )
+      .join('');
+
+    function badgeClass(tone) {
+      if (tone === 'tertiary') return 'bg-light-tertiary-container text-light-on-tertiary-container';
+      if (tone === 'coral') return 'bg-coral-orange text-deep-navy';
+      return 'bg-light-secondary-container text-light-on-secondary-container';
+    }
+
+    function renderCard(p) {
+      return (
+        `<article class="card-hover bg-white rounded-2xl border border-light-outline-variant p-3 md:p-4 flex flex-col gap-2.5 md:gap-4 h-full">` +
+        `<a href="chi-tiet-san-pham.html?id=${p.id}" class="relative overflow-hidden rounded-xl aspect-[4/3] bg-light-surface-container block">` +
+        `<img src="${p.image}" alt="${p.name}" referrerpolicy="no-referrer" class="w-full h-full object-cover" />` +
+        `<span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full font-label font-semibold text-[11px] ${badgeClass(p.badgeTone)}">${p.badge}</span>` +
+        `</a>` +
+        `<div class="flex flex-col gap-0.5">` +
+        `<span class="font-label font-semibold text-xs text-light-secondary">${p.strain}</span>` +
+        `<h3 class="font-title font-semibold text-sm md:text-lg text-deep-navy line-clamp-1">${p.shortName}</h3>` +
+        `<p class="font-mono text-sm text-light-primary tabular-nums">${window.formatVND(p.price)} / ${p.unit}</p>` +
+        `</div>` +
+        `<div class="mt-auto pt-1"><a href="chi-tiet-san-pham.html?id=${p.id}" class="w-full inline-flex items-center justify-center py-2 md:py-2.5 rounded-full bg-light-primary text-white font-label font-semibold text-xs md:text-sm hover:bg-ocean-blue transition-colors">Xem chi tiết</a></div>` +
+        `</article>`
+      );
+    }
+
+    document.getElementById('home-featured-grid').innerHTML = window.GW_PRODUCTS.filter((p) => p.isFeatured)
+      .map(renderCard)
+      .join('');
+    document.getElementById('home-bestseller-grid').innerHTML = window.GW_PRODUCTS.filter((p) => p.isBestSeller)
+      .map(renderCard)
+      .join('');
+    document.getElementById('home-new-grid').innerHTML = window.GW_PRODUCTS.filter((p) => p.isNewArrival)
+      .map(
+        (p) =>
+          `<article class="card-hover bg-white rounded-2xl border border-light-outline-variant p-4 flex flex-col gap-2.5">` +
+          `<a href="chi-tiet-san-pham.html?id=${p.id}" class="relative overflow-hidden rounded-xl aspect-[4/3] block">` +
+          `<img src="${p.image}" alt="${p.name}" referrerpolicy="no-referrer" class="w-full h-full object-cover" />` +
+          `<span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-coral-orange text-deep-navy font-label font-semibold text-xs">${p.badge}</span>` +
+          `</a>` +
+          `<h3 class="font-title font-semibold text-base text-deep-navy">${p.shortName}</h3>` +
+          `<div class="flex items-center justify-between"><span class="font-mono text-sm text-light-primary tabular-nums">${window.formatVND(p.price)}</span>` +
+          `<a href="chi-tiet-san-pham.html?id=${p.id}" class="font-label font-semibold text-sm text-light-primary hover:underline">Chi tiết</a></div>` +
+          `</article>`
+      )
+      .join('');
+  </script>
+</body>
+</html>

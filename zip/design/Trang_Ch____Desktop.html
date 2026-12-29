@@ -1,0 +1,560 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GUPPY WORLD – Thế Giới Cá Bảy Màu Thuần Chủng</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b526daaa0b490138===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ocean-blue': '#087EBA',
+        'aqua-teal': '#14B8A6',
+        'deep-navy': '#12304A',
+        'pure-white': '#FFFFFF',
+        'soft-slate': '#F1F5F9',
+        'coral-orange': '#FB923C',
+        'light-primary': '#006495',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#CBE6FF',
+        'light-on-primary-container': '#001E30',
+        'light-secondary': '#006B5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B4FFF1',
+        'light-on-secondary-container': '#00201C',
+        'light-tertiary': '#B95F01',
+        'light-on-tertiary': '#070707',
+        'light-tertiary-container': '#FFEDE4',
+        'light-on-tertiary-container': '#301400',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#12304A',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface-variant': '#46617D',
+        'light-outline': '#7893B2',
+        'light-outline-variant': '#CBD5E1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-success': '#006B5F',
+        'light-on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Alata&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <!-- Logo -->
+      <a href="../home-desktop/TrangChu.html" class="flex items-center gap-gutter-sm shrink-0">
+        <svg class="w-11 h-11 shrink-0" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M22 24C26 17 34 14 42 15C44 20 44 28 42 33C34 34 26 31 22 24Z" fill="#087EBA"></path>
+          <path d="M25 24C29 19 35 17 41 18C42 22 42 26 41 30C35 31 29 29 25 24Z" fill="#14B8A6"></path>
+          <path d="M29 24C32 21 37 20 41 21C41.5 23 41.5 25 41 27C37 28 32 27 29 24Z" fill="#FB923C"></path>
+          <ellipse cx="15" cy="24" rx="10" ry="6" fill="#12304A"></ellipse>
+          <path d="M12 18C14 14 19 13 22 17" fill="#14B8A6"></path>
+          <circle cx="9.5" cy="22.5" r="1.5" fill="#FFFFFF"></circle>
+        </svg>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy tracking-tight leading-none">GUPPY WORLD</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">THE WORLD OF GUPPY FISH</span>
+        </div>
+      </a>
+
+      <!-- Search -->
+      <form class="flex-1 max-w-md hidden md:block">
+        <label class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant text-title-lg" aria-hidden="true">search</span>
+          <input type="search" placeholder="Tìm Blue Grass, Red Dragon, Full Red, phụ kiện..." class="w-full pl-11 pr-gutter-md py-2.5 rounded-full bg-light-surface-container border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:bg-light-surface focus:border-ocean-blue focus:ring-1 focus:ring-ocean-blue">
+        </label>
+      </form>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="#" class="px-gutter-md py-2 rounded-full text-label-lg font-label text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Đăng nhập</span>
+        </a>
+        <a href="#" class="px-gutter-md py-2 rounded-full bg-light-surface-container text-label-lg font-label text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Đăng ký</span>
+        </a>
+        <a href="../cart-desktop/GioHang.html" aria-label="Giỏ hàng có 3 sản phẩm" class="relative inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-ocean-blue transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <span data-design-text-token="label-lg">Giỏ hàng</span>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-coral-orange text-deep-navy font-label text-label-sm tabular-nums">3</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Navigation Menu -->
+    <nav aria-label="Điều hướng chính" class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex items-center justify-between">
+        <ul class="flex items-center gap-gutter-xl">
+          <li>
+            <a href="../home-desktop/TrangChu.html" aria-current="page" class="inline-flex items-center py-3 border-b-2 border-light-primary text-light-primary font-label text-label-lg">
+              <span data-design-text-token="label-lg">Trang chủ</span>
+            </a>
+          </li>
+          <li>
+            <a href="../products-desktop/SanPham.html" class="inline-flex items-center py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg">
+              <span data-design-text-token="label-lg">Sản phẩm</span>
+            </a>
+          </li>
+          <li>
+            <a href="../about-desktop/GioiThieu.html" class="inline-flex items-center py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg">
+              <span data-design-text-token="label-lg">Giới thiệu</span>
+            </a>
+          </li>
+          <li>
+            <a href="../contact-desktop/LienHe.html" class="inline-flex items-center py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg">
+              <span data-design-text-token="label-lg">Liên hệ</span>
+            </a>
+          </li>
+        </ul>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hidden lg:inline">Giao cá sống khỏe toàn quốc • Bảo hành 100%</span>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+    <!-- HERO BANNER -->
+    <section class="max-w-7xl mx-auto px-gutter-lg pt-gutter-lg pb-gutter-xl">
+      <div class="relative rounded-xl overflow-hidden bg-deep-navy min-h-[420px] grid grid-cols-1 lg:grid-cols-12 items-center">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAkIw5kcwHHZ4fv6TIUhHyEf0-OlkO44oH5X5kN9yc5QT-r1EL_A2aT4DBJLH_cJPNhe3jM38kAoUjxlIn9x5C6ZV1GEy8qUwg2bdHfWbsi-N4B6jj9MfnVvMW165AlJqzpRy-qdWAsoAPspfiVOet4q6YQq1ue3Ug_qmSevZD1DAl9-L82tetD0xOtr2I2arELo_8D3MwxEjVJlrJ9hV_ekc5hxfvHoh_u0HlEZo6OlMq5Ni4DyEnNy1Yy" alt="Cá bảy màu Guppy thuần chủng bơi trong hồ thủy sinh" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="830e8b8c03a4dd91===../../images/hero_guppy_banner.jpg">
+        <div class="absolute inset-0 bg-gradient-to-r from-deep-navy via-deep-navy/85 to-transparent"></div>
+        <div class="relative z-10 lg:col-span-7 p-gutter-xl flex flex-col gap-gutter-md">
+          <span class="inline-flex self-start items-center gap-gutter-xs px-3 py-1 rounded-full bg-aqua-teal text-deep-navy font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+            <span data-design-text-token="label-sm">Trại cá thuần chủng chuẩn quốc tế</span>
+          </span>
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg text-pure-white text-balance">
+            Tinh Hoa Cá Bảy Màu Guppy Thuần Chủng
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-soft-slate max-w-prose text-pretty">
+            Tuyển chọn hơn 20 dòng cá Guppy cao cấp từ Blue Grass, Red Dragon đến Full Red, đóng gói oxy chuẩn quy trình và bảo hành sống khỏe tận tay người chơi.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <a href="../products-desktop/SanPham.html" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-coral-orange text-deep-navy font-label text-label-lg hover:bg-pure-white transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Khám phá bộ sưu tập</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="../about-desktop/GioiThieu.html" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-pure-white/15 border border-pure-white/40 text-pure-white font-label text-label-lg hover:bg-pure-white/25 transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Tham quan showroom</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DANH MỤC DÒNG CÁ -->
+    <section class="max-w-7xl mx-auto px-gutter-lg pb-section">
+      <div class="flex items-end justify-between gap-gutter-md mb-gutter-lg">
+        <div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Danh Mục Dòng Cá Guppy</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">8 dòng cá bảy màu được giới chơi cá cảnh săn đón nhất</p>
+        </div>
+        <a href="../products-desktop/SanPham.html" class="inline-flex items-center gap-gutter-xs text-light-primary font-label text-label-lg hover:underline">
+          <span data-design-text-token="label-lg">Xem tất cả</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md">
+        <a href="../products-desktop/SanPham.html" class="group bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md hover:border-ocean-blue transition-colors duration-state-change flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCDCIL_8b3tZao-KDbk6tttD2s2CKnJRoaHI-IHIgO_bQ9_7zkVTknas0BKcsKoKfMVtknCG4J2hlVB25FEkZ6lfFVt--Nb0P9RfFcP3y1JgDXbn4-r3XA5HCdsksUg2fWbwGhzpEQbQnmjdrr6AZxPX21Q19Ot5ktlLDsUE9IcgWKRLJ_yE7Zd7OFXeEQIIFx5Z4nL_kDIAKrr1zIAEclsYeJzisKTOl1H9CmZX5NZofmlI53EM93C25g" alt="Blue Grass Guppy" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="9f3e5304e20c125f===../../images/guppy_blue_grass.jpg">
+          <div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary">Blue Grass</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">14 sản phẩm</p>
+          </div>
+        </a>
+        <a href="../products-desktop/SanPham.html" class="group bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md hover:border-ocean-blue transition-colors duration-state-change flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBKgEpjWFEC1Vo9esCVPLH26DrFOovPSNb527C_v1618szRATH2eDas9iKg5lY6qaXNNhCPPnFv34_oM7xwLcxX6Qyf9VZHyjMghDtSAW_KVdnkj-aNNMwhj_JgmyLFOnW19WU4iUaLjBW2B2nPAZNGPaLNn9FhBPZsrBA0ems4m_-AQ0MaqXWSo3hCIoGUZ2F-_INYk7nDxvptC5drjf6wo0Uqubz6gSnB6sBrWoisxdD5-x0cryUDcg" alt="Red Dragon Guppy" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="3d1cad585dd73fe7===../../images/guppy_red_dragon.jpg">
+          <div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary">Red Dragon</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">11 sản phẩm</p>
+          </div>
+        </a>
+        <a href="../products-desktop/SanPham.html" class="group bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md hover:border-ocean-blue transition-colors duration-state-change flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIX9tCT8EzW4snfdRC8jU-JseMeH5M6i7Q7GN-Z_8GyM862yhoajumJ4gDzpQUd7RKMalrWUrXsJ-mRxVEHAQyjixDUBnLnbvEQmZ8H9ewj0BzUTMb0Q-UHaxESOO1WJU53fCjd1xEOlHZTejoSLZ5eIOCE7OQiG-eqolNA_vUNNH4djMlfHS5ePLzar53-dkhPhL976Uet14SVY6wKS_jW2tRXIr9ECHlpNIa2lMI3uOUHwLmxDlmajiiDg" alt="Yellow Cobra Guppy" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="ca0c01475f7bda23===../../images/guppy_yellow_cobra.jpg">
+          <div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary">Yellow Cobra</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">9 sản phẩm</p>
+          </div>
+        </a>
+        <a href="../products-desktop/SanPham.html" class="group bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md hover:border-ocean-blue transition-colors duration-state-change flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgb2VmCCi0YWqb3tlrYeT9agHed6tHGZj0monN_XLVS0IYCDXcMrHl2glrWbm7xtpFgzjsZt7UhyLatFlkimxiLBP_YjO4WYHjkF1mwsbqmNdbZNyGvxoPhLZXgH160oykQ9ePeLD08JA5mIBdvwtg5QnBJWdiA2vWXWX1dlt45Lvi504yvQ9pIlYSnOf_zaCp5N1tKrmUhqAdIQQ9wm8HW2oqs0U5ANlkh2vYbGG7Xu5Rl_dA3NlsX9CS" alt="Moscow Blue Guppy" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="8a324b79ee7808b6===../../images/guppy_moscow_blue.jpg">
+          <div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary">Moscow Blue</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">8 sản phẩm</p>
+          </div>
+        </a>
+        <a href="../products-desktop/SanPham.html" class="group bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md hover:border-ocean-blue transition-colors duration-state-change flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxkCKhRMmWABH61IfI7Wgw6all3blGXkaZ691bMsnSfnTndeDXdR6nw1fLrvR7KVj0AhE9wAXl5m0_2hqGSkc2aLOxgwxT-WLlBvQJSrGnOi0Praz7XyZD2zb_RtcNS5xTUF4vOv0j9ky9lJge7LnbCuQJMYVb9HY_w6-qrNXTjjp9HilEmRFrkodxMTvS-5LYh7GNWq-Bd-YkcmnS7q-VpVhO6qJDOMC-QpfwBg5z6Ahlt7vaFLMp" alt="Full Red Guppy" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="1ced402c073f142b===../../images/guppy_full_red.jpg">
+          <div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary">Full Red</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">16 sản phẩm</p>
+          </div>
+        </a>
+        <a href="../products-desktop/SanPham.html" class="group bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md hover:border-ocean-blue transition-colors duration-state-change flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAzGfep9DwY4ZxPBzbjA8CBEm9y0JEFRTxkqfVROdEGmVZ45sx65TZ0bPMSBZqVZRZkvLmM4FNnEGv_3gzn7NkyTxGHzD9n28RRaBQD0p9dTjcaaxa1h8t5rBKJGu9exTYpJR3Xdy-POLxNgg1zyp2G9WzNdxBSmqQdwedYJJLTTcZXbYcIHlIHnR9_L2O6s7RHJRM1FLV_UoQdcEaehM2Z6-XFe0Yz229APUU4-yxW4aE5" alt="Koi Guppy" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="c37a90167a678d2c===../../images/guppy_koi.jpg">
+          <div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary">Koi Guppy</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">12 sản phẩm</p>
+          </div>
+        </a>
+        <a href="../products-desktop/SanPham.html" class="group bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md hover:border-ocean-blue transition-colors duration-state-change flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAqUEiMxXsMKNzPXMsdeWhFxBYIEWR2Ubfkkc1JtGiGiquBFHaXGlLxUjo9lwBFMQMGh_8r2MaFYPFgoiwAIodO8P5XOMCZsN1ARnrBukxru0JfgLWopACaMaEs7Z1LwDrIZFMyY2PqEqlYLQcnRMFdn4cCOsWEtNG9y49Irpx75iEDCoqPxo_K7nUsaMDwU6QMBOV7EIwE3tFAHq_l-30ENwgWVEQWQp7SsYr8rrgBAaaKbWRUGKBjcQ" alt="Dumbo Ear Guppy" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="8100938b5b4c7233===../../images/guppy_dumbo_ear.jpg">
+          <div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary">Dumbo Ear</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">10 sản phẩm</p>
+          </div>
+        </a>
+        <a href="../products-desktop/SanPham.html" class="group bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md hover:border-ocean-blue transition-colors duration-state-change flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5lf5HnTbq1y20ZhA0WfwLhXkqA0IKF-r8-hvg098k0ydIXCW6raR1W3cWMUdAS80FgTZr5zyTkM0BKIgE8z4TUU_k51wWpTZ8xN8bSJU1c_YJgcwPujgxzprQ2b863uGTMnajlAv2xVroHzjZ62-Gaifi0FG8NfDj4Ow1vt_BjnkvOeoiBfkxunZsGB0GAIupBpA4wMdhmPCsGBqmxs1qtK-1CYFxWyxUyuDbQkA5JtPxNCgi" alt="Albino Guppy" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="8d87f675bfef4663===../../images/guppy_albino.jpg">
+          <div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary">Albino Guppy</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">7 sản phẩm</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- SẢN PHẨM NỔI BẬT -->
+    <section class="max-w-7xl mx-auto px-gutter-lg pb-section">
+      <div class="flex items-end justify-between gap-gutter-md mb-gutter-lg">
+        <div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Sản Phẩm Nổi Bật</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Cá giống tuyển chọn vây to, form chuẩn, màu sắc rực rỡ</p>
+        </div>
+        <a href="../products-desktop/SanPham.html" class="text-light-primary font-label text-label-lg hover:underline">Xem thêm</a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+        <!-- Card 1 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md shadow-sm hover:shadow-md transition-shadow duration-surface-enter flex flex-col gap-gutter-md h-full">
+          <div class="relative overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCDCIL_8b3tZao-KDbk6tttD2s2CKnJRoaHI-IHIgO_bQ9_7zkVTknas0BKcsKoKfMVtknCG4J2hlVB25FEkZ6lfFVt--Nb0P9RfFcP3y1JgDXbn4-r3XA5HCdsksUg2fWbwGhzpEQbQnmjdrr6AZxPX21Q19Ot5ktlLDsUE9IcgWKRLJ_yE7Zd7OFXeEQIIFx5Z4nL_kDIAKrr1zIAEclsYeJzisKTOl1H9CmZX5NZofmlI53EM93C25g" alt="Blue Grass Ribbon Thuần Chủng" class="w-full h-full object-cover" data-stitch-original-src="9f3e5304e20c125f===../../images/guppy_blue_grass.jpg">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Nổi bật</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Blue Grass</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Blue Grass Ribbon</h3>
+            <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">220.000đ / Cặp</p>
+          </div>
+          <footer class="mt-auto pt-gutter-sm">
+            <a href="../product-detail-desktop/ChiTietSanPham.html" class="w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-ocean-blue transition-colors duration-state-change">Xem chi tiết</a>
+          </footer>
+        </article>
+
+        <!-- Card 2 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md shadow-sm hover:shadow-md transition-shadow duration-surface-enter flex flex-col gap-gutter-md h-full">
+          <div class="relative overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBKgEpjWFEC1Vo9esCVPLH26DrFOovPSNb527C_v1618szRATH2eDas9iKg5lY6qaXNNhCPPnFv34_oM7xwLcxX6Qyf9VZHyjMghDtSAW_KVdnkj-aNNMwhj_JgmyLFOnW19WU4iUaLjBW2B2nPAZNGPaLNn9FhBPZsrBA0ems4m_-AQ0MaqXWSo3hCIoGUZ2F-_INYk7nDxvptC5drjf6wo0Uqubz6gSnB6sBrWoisxdD5-x0cryUDcg" alt="Red Dragon Big Tail" class="w-full h-full object-cover" data-stitch-original-src="3d1cad585dd73fe7===../../images/guppy_red_dragon.jpg">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Thuần chủng</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Red Dragon</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Red Dragon Big Tail</h3>
+            <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">180.000đ / Cặp</p>
+          </div>
+          <footer class="mt-auto pt-gutter-sm">
+            <a href="../product-detail-desktop/ChiTietSanPham.html" class="w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-ocean-blue transition-colors duration-state-change">Xem chi tiết</a>
+          </footer>
+        </article>
+
+        <!-- Card 3 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md shadow-sm hover:shadow-md transition-shadow duration-surface-enter flex flex-col gap-gutter-md h-full">
+          <div class="relative overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxkCKhRMmWABH61IfI7Wgw6all3blGXkaZ691bMsnSfnTndeDXdR6nw1fLrvR7KVj0AhE9wAXl5m0_2hqGSkc2aLOxgwxT-WLlBvQJSrGnOi0Praz7XyZD2zb_RtcNS5xTUF4vOv0j9ky9lJge7LnbCuQJMYVb9HY_w6-qrNXTjjp9HilEmRFrkodxMTvS-5LYh7GNWq-Bd-YkcmnS7q-VpVhO6qJDOMC-QpfwBg5z6Ahlt7vaFLMp" alt="Albino Full Red BDS" class="w-full h-full object-cover" data-stitch-original-src="1ced402c073f142b===../../images/guppy_full_red.jpg">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Nổi bật</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Full Red</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Albino Full Red BDS</h3>
+            <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">250.000đ / Cặp</p>
+          </div>
+          <footer class="mt-auto pt-gutter-sm">
+            <a href="../product-detail-desktop/ChiTietSanPham.html" class="w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-ocean-blue transition-colors duration-state-change">Xem chi tiết</a>
+          </footer>
+        </article>
+
+        <!-- Card 4 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md shadow-sm hover:shadow-md transition-shadow duration-surface-enter flex flex-col gap-gutter-md h-full">
+          <div class="relative overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAqUEiMxXsMKNzPXMsdeWhFxBYIEWR2Ubfkkc1JtGiGiquBFHaXGlLxUjo9lwBFMQMGh_8r2MaFYPFgoiwAIodO8P5XOMCZsN1ARnrBukxru0JfgLWopACaMaEs7Z1LwDrIZFMyY2PqEqlYLQcnRMFdn4cCOsWEtNG9y49Irpx75iEDCoqPxo_K7nUsaMDwU6QMBOV7EIwE3tFAHq_l-30ENwgWVEQWQp7SsYr8rrgBAaaKbWRUGKBjcQ" alt="Dumbo Ear Red Tail" class="w-full h-full object-cover" data-stitch-original-src="8100938b5b4c7233===../../images/guppy_dumbo_ear.jpg">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Vây tai to</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Dumbo Ear</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Dumbo Ear Platinum</h3>
+            <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">210.000đ / Cặp</p>
+          </div>
+          <footer class="mt-auto pt-gutter-sm">
+            <a href="../product-detail-desktop/ChiTietSanPham.html" class="w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-ocean-blue transition-colors duration-state-change">Xem chi tiết</a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- CÁ BÁN CHẠY -->
+    <section class="bg-light-surface-container py-section border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg">
+        <div class="flex items-end justify-between gap-gutter-md mb-gutter-lg">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Cá Bán Chạy Nhất</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Những dòng Guppy dễ nuôi, sinh sản khỏe được khách hàng đặt nhiều nhất tuần qua</p>
+          </div>
+          <a href="../products-desktop/SanPham.html" class="text-light-primary font-label text-label-lg hover:underline">Xem bảng xếp hạng</a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <article class="bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md shadow-sm flex flex-col gap-gutter-md h-full">
+            <div class="relative overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAzGfep9DwY4ZxPBzbjA8CBEm9y0JEFRTxkqfVROdEGmVZ45sx65TZ0bPMSBZqVZRZkvLmM4FNnEGv_3gzn7NkyTxGHzD9n28RRaBQD0p9dTjcaaxa1h8t5rBKJGu9exTYpJR3Xdy-POLxNgg1zyp2G9WzNdxBSmqQdwedYJJLTTcZXbYcIHlIHnR9_L2O6s7RHJRM1FLV_UoQdcEaehM2Z6-XFe0Yz229APUU4-yxW4aE5" alt="Koi Red Ear Guppy" class="w-full h-full object-cover" data-stitch-original-src="c37a90167a678d2c===../../images/guppy_koi.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm">Bán chạy #1</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-secondary">Koi Guppy</span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Koi Red Ear Gen Chuẩn</h3>
+              <p class="font-mono text-mono-md text-light-primary tabular-nums">165.000đ / Cặp</p>
+            </div>
+            <footer class="mt-auto pt-gutter-sm">
+              <a href="../product-detail-desktop/ChiTietSanPham.html" class="w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-ocean-blue transition-colors duration-state-change">Xem chi tiết</a>
+            </footer>
+          </article>
+
+          <article class="bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md shadow-sm flex flex-col gap-gutter-md h-full">
+            <div class="relative overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIX9tCT8EzW4snfdRC8jU-JseMeH5M6i7Q7GN-Z_8GyM862yhoajumJ4gDzpQUd7RKMalrWUrXsJ-mRxVEHAQyjixDUBnLnbvEQmZ8H9ewj0BzUTMb0Q-UHaxESOO1WJU53fCjd1xEOlHZTejoSLZ5eIOCE7OQiG-eqolNA_vUNNH4djMlfHS5ePLzar53-dkhPhL976Uet14SVY6wKS_jW2tRXIr9ECHlpNIa2lMI3uOUHwLmxDlmajiiDg" alt="Yellow Cobra Lace" class="w-full h-full object-cover" data-stitch-original-src="ca0c01475f7bda23===../../images/guppy_yellow_cobra.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm">Bán chạy #2</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-secondary">Yellow Cobra</span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Yellow Cobra Lace</h3>
+              <p class="font-mono text-mono-md text-light-primary tabular-nums">145.000đ / Cặp</p>
+            </div>
+            <footer class="mt-auto pt-gutter-sm">
+              <a href="../product-detail-desktop/ChiTietSanPham.html" class="w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-ocean-blue transition-colors duration-state-change">Xem chi tiết</a>
+            </footer>
+          </article>
+
+          <article class="bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md shadow-sm flex flex-col gap-gutter-md h-full">
+            <div class="relative overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgb2VmCCi0YWqb3tlrYeT9agHed6tHGZj0monN_XLVS0IYCDXcMrHl2glrWbm7xtpFgzjsZt7UhyLatFlkimxiLBP_YjO4WYHjkF1mwsbqmNdbZNyGvxoPhLZXgH160oykQ9ePeLD08JA5mIBdvwtg5QnBJWdiA2vWXWX1dlt45Lvi504yvQ9pIlYSnOf_zaCp5N1tKrmUhqAdIQQ9wm8HW2oqs0U5ANlkh2vYbGG7Xu5Rl_dA3NlsX9CS" alt="Moscow Blue Đuôi Lớn" class="w-full h-full object-cover" data-stitch-original-src="8a324b79ee7808b6===../../images/guppy_moscow_blue.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm">Bán chạy #3</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-secondary">Moscow Blue</span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Moscow Blue Ánh Kim</h3>
+              <p class="font-mono text-mono-md text-light-primary tabular-nums">190.000đ / Cặp</p>
+            </div>
+            <footer class="mt-auto pt-gutter-sm">
+              <a href="../product-detail-desktop/ChiTietSanPham.html" class="w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-ocean-blue transition-colors duration-state-change">Xem chi tiết</a>
+            </footer>
+          </article>
+
+          <article class="bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md shadow-sm flex flex-col gap-gutter-md h-full">
+            <div class="relative overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5lf5HnTbq1y20ZhA0WfwLhXkqA0IKF-r8-hvg098k0ydIXCW6raR1W3cWMUdAS80FgTZr5zyTkM0BKIgE8z4TUU_k51wWpTZ8xN8bSJU1c_YJgcwPujgxzprQ2b863uGTMnajlAv2xVroHzjZ62-Gaifi0FG8NfDj4Ow1vt_BjnkvOeoiBfkxunZsGB0GAIupBpA4wMdhmPCsGBqmxs1qtK-1CYFxWyxUyuDbQkA5JtPxNCgi" alt="Albino Gold Tail" class="w-full h-full object-cover" data-stitch-original-src="8d87f675bfef4663===../../images/guppy_albino.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm">Bán chạy #4</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-secondary">Albino Guppy</span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Albino Gold Sunset</h3>
+              <p class="font-mono text-mono-md text-light-primary tabular-nums">155.000đ / Cặp</p>
+            </div>
+            <footer class="mt-auto pt-gutter-sm">
+              <a href="../product-detail-desktop/ChiTietSanPham.html" class="w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-ocean-blue transition-colors duration-state-change">Xem chi tiết</a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÁ MỚI VỀ & PHỤ KIỆN NUÔI CÁ -->
+    <section class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- Cá mới về (7 cols) -->
+      <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+        <div class="flex items-end justify-between">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Cá Mới Về Tuần Này</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Đợt cá nhập trại mới đã dưỡng khỏe 14 ngày</p>
+          </div>
+          <a href="../products-desktop/SanPham.html" class="text-light-primary font-label text-label-lg hover:underline">Xem tất cả</a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <article class="bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="relative overflow-hidden rounded-md aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCDCIL_8b3tZao-KDbk6tttD2s2CKnJRoaHI-IHIgO_bQ9_7zkVTknas0BKcsKoKfMVtknCG4J2hlVB25FEkZ6lfFVt--Nb0P9RfFcP3y1JgDXbn4-r3XA5HCdsksUg2fWbwGhzpEQbQnmjdrr6AZxPX21Q19Ot5ktlLDsUE9IcgWKRLJ_yE7Zd7OFXeEQIIFx5Z4nL_kDIAKrr1zIAEclsYeJzisKTOl1H9CmZX5NZofmlI53EM93C25g" alt="Blue Grass Glass Belly" class="w-full h-full object-cover" data-stitch-original-src="9f3e5304e20c125f===../../images/guppy_blue_grass.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-coral-orange text-deep-navy font-label text-label-sm">Mới về</span>
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface">Blue Grass Glass Belly</h3>
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-md text-light-primary tabular-nums">260.000đ</span>
+              <a href="../product-detail-desktop/ChiTietSanPham.html" class="text-label-lg font-label text-light-primary hover:underline">Chi tiết</a>
+            </div>
+          </article>
+
+          <article class="bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="relative overflow-hidden rounded-md aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBKgEpjWFEC1Vo9esCVPLH26DrFOovPSNb527C_v1618szRATH2eDas9iKg5lY6qaXNNhCPPnFv34_oM7xwLcxX6Qyf9VZHyjMghDtSAW_KVdnkj-aNNMwhj_JgmyLFOnW19WU4iUaLjBW2B2nPAZNGPaLNn9FhBPZsrBA0ems4m_-AQ0MaqXWSo3hCIoGUZ2F-_INYk7nDxvptC5drjf6wo0Uqubz6gSnB6sBrWoisxdD5-x0cryUDcg" alt="Red Dragon Ribbon C" class="w-full h-full object-cover" data-stitch-original-src="3d1cad585dd73fe7===../../images/guppy_red_dragon.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-coral-orange text-deep-navy font-label text-label-sm">Mới về</span>
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface">Red Dragon Ribbon</h3>
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-md text-light-primary tabular-nums">240.000đ</span>
+              <a href="../product-detail-desktop/ChiTietSanPham.html" class="text-label-lg font-label text-light-primary hover:underline">Chi tiết</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Phụ kiện nuôi cá (5 cols) -->
+      <div class="lg:col-span-5 bg-light-surface rounded-xl border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div>
+          <span class="inline-flex px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm mb-gutter-xs">Phụ kiện chuyên dụng</span>
+          <h2 class="font-headline text-headline-md text-light-on-surface">Phụ Kiện Nuôi Cá Guppy</h2>
+        </div>
+        <div class="overflow-hidden rounded-md aspect-[4/3] bg-light-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3mQUIhVs1hNUTvbQz0J_tQgHv7IiF-Yfl3aUck9SkEBQdaMOPR1FZs468000djT6TRQy7HI3C4KauZYxU3n_tMcJ4TGCvpZXrOqABCOcDllJg3bL5dDxxW3lCoTb14BcfWYLLlk-GBi49wYbJjNNfODw6obzrO2-ffpenGTkvC6xTaZ3higiy30BPJiCTIlO9EqIN904_v9VqwfZgk1ESdUZRjZheasR2XfvpZPtaUG-Zx3NUbw2giQraHfc" alt="Hồ kính siêu trong, lọc bio, đèn LED và thức ăn cho cá Guppy" class="w-full h-full object-cover" data-stitch-original-src="4ce56a222dae42ff===../../images/aquarium_accessories.jpg">
+        </div>
+        <ul class="flex flex-col gap-gutter-sm divide-y divide-light-outline-variant">
+          <li class="pt-gutter-sm flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface">Cám Inve Thái 5/8 tăng màu (100g)</span>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums">65.000đ</span>
+          </li>
+          <li class="pt-gutter-sm flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface">Lọc Bio Vi Sinh đôi cho hồ Guppy</span>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums">85.000đ</span>
+          </li>
+          <li class="pt-gutter-sm flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface">Hồ kính siêu trong 30x20x25cm</span>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums">290.000đ</span>
+          </li>
+        </ul>
+        <a href="../products-desktop/SanPham.html" class="mt-gutter-xs w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high transition-colors duration-state-change">
+          <span>Xem toàn bộ phụ kiện</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-deep-navy text-pure-white mt-auto">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M22 24C26 17 34 14 42 15C44 20 44 28 42 33C34 34 26 31 22 24Z" fill="#087EBA"></path>
+            <path d="M25 24C29 19 35 17 41 18C42 22 42 26 41 30C35 31 29 29 25 24Z" fill="#14B8A6"></path>
+            <path d="M29 24C32 21 37 20 41 21C41.5 23 41.5 25 41 27C37 28 32 27 29 24Z" fill="#FB923C"></path>
+            <ellipse cx="15" cy="24" rx="10" ry="6" fill="#FFFFFF"></ellipse>
+            <circle cx="9.5" cy="22.5" r="1.5" fill="#12304A"></circle>
+          </svg>
+          <span class="font-headline text-title-lg text-pure-white">GUPPY WORLD</span>
+        </div>
+        <p class="font-body text-body-md text-soft-slate">Hệ thống trại giống và cửa hàng cá cảnh bảy màu thuần chủng hàng đầu Việt Nam.</p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-pure-white">Dòng Cá Phổ Biến</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-soft-slate">
+          <li><a href="../products-desktop/SanPham.html" class="hover:text-pure-white">Blue Grass &amp; Red Dragon</a></li>
+          <li><a href="../products-desktop/SanPham.html" class="hover:text-pure-white">Full Red &amp; Moscow Blue</a></li>
+          <li><a href="../products-desktop/SanPham.html" class="hover:text-pure-white">Koi Guppy &amp; Dumbo Ear</a></li>
+          <li><a href="../products-desktop/SanPham.html" class="hover:text-pure-white">Yellow Cobra &amp; Albino</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-pure-white">Liên Kết Nhanh</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-soft-slate">
+          <li><a href="../about-desktop/GioiThieu.html" class="hover:text-pure-white">Về GUPPY WORLD</a></li>
+          <li><a href="../cart-desktop/GioHang.html" class="hover:text-pure-white">Giỏ hàng của bạn</a></li>
+          <li><a href="../checkout-desktop/ThanhToan.html" class="hover:text-pure-white">Thanh toán &amp; Vận chuyển</a></li>
+          <li><a href="../contact-desktop/LienHe.html" class="hover:text-pure-white">Liên hệ tư vấn</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-pure-white">Thông Tin Cửa Hàng</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-soft-slate">
+          <li>248 Nguyễn Thị Minh Khai, Q.3, TP.HCM</li>
+          <li>Hotline: 0909 868 686</li>
+          <li>Email: hello@guppyworld.vn</li>
+          <li>Mở cửa: 08:30 – 21:00 (Thứ 2 – CN)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-pure-white/15 py-gutter-md text-center font-body text-body-md text-soft-slate">
+      © 2026 GUPPY WORLD – THE WORLD OF GUPPY FISH. Bảo lưu mọi quyền.
+    </div>
+  </footer>
+
+
+
+</body></html>

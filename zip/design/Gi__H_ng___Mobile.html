@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giỏ Hàng Mobile – GUPPY WORLD</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b526daaa0b490138===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ocean-blue': '#087EBA',
+        'aqua-teal': '#14B8A6',
+        'deep-navy': '#12304A',
+        'pure-white': '#FFFFFF',
+        'soft-slate': '#F1F5F9',
+        'coral-orange': '#FB923C',
+        'light-primary': '#006495',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#CBE6FF',
+        'light-on-primary-container': '#001E30',
+        'light-secondary': '#006B5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B4FFF1',
+        'light-on-secondary-container': '#00201C',
+        'light-tertiary': '#B95F01',
+        'light-on-tertiary': '#070707',
+        'light-tertiary-container': '#FFEDE4',
+        'light-on-tertiary-container': '#301400',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#12304A',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface-variant': '#46617D',
+        'light-outline': '#7893B2',
+        'light-outline-variant': '#CBD5E1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-success': '#006B5F',
+        'light-on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Alata&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body min-h-screen flex flex-col pb-24">
+
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant px-gutter-md py-3 flex items-center justify-between">
+    <a href="../home-mobile/TrangChuMobile.html" class="inline-flex items-center gap-1 font-label text-label-lg text-light-on-surface">
+      <span class="material-symbols-outlined text-title-lg">arrow_back</span>
+      <span>Giỏ hàng (3)</span>
+    </a>
+    <a href="../products-mobile/SanPhamMobile.html" class="font-label text-label-lg text-light-primary">Mua thêm</a>
+  </header>
+
+  <main class="flex-1 px-gutter-md py-gutter-md flex flex-col gap-gutter-md">
+    <div class="bg-light-surface rounded-xl border border-light-outline-variant divide-y divide-light-outline-variant">
+      <div class="p-gutter-md flex gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCDCIL_8b3tZao-KDbk6tttD2s2CKnJRoaHI-IHIgO_bQ9_7zkVTknas0BKcsKoKfMVtknCG4J2hlVB25FEkZ6lfFVt--Nb0P9RfFcP3y1JgDXbn4-r3XA5HCdsksUg2fWbwGhzpEQbQnmjdrr6AZxPX21Q19Ot5ktlLDsUE9IcgWKRLJ_yE7Zd7OFXeEQIIFx5Z4nL_kDIAKrr1zIAEclsYeJzisKTOl1H9CmZX5NZofmlI53EM93C25g" alt="Blue Grass Ribbon" class="w-20 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="9f3e5304e20c125f===../../images/guppy_blue_grass.jpg">
+        <div class="flex-1 flex flex-col gap-1">
+          <h2 class="font-title text-title-md text-light-on-surface">Blue Grass Ribbon</h2>
+          <p class="font-mono text-mono-md text-light-primary tabular-nums">220.000đ</p>
+          <div class="flex items-center justify-between pt-1">
+            <span class="font-body text-body-md text-light-on-surface-variant">SL: 1 cặp</span>
+            <span class="font-mono text-body-md text-light-on-surface tabular-nums">220.000đ</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-gutter-md flex gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxkCKhRMmWABH61IfI7Wgw6all3blGXkaZ691bMsnSfnTndeDXdR6nw1fLrvR7KVj0AhE9wAXl5m0_2hqGSkc2aLOxgwxT-WLlBvQJSrGnOi0Praz7XyZD2zb_RtcNS5xTUF4vOv0j9ky9lJge7LnbCuQJMYVb9HY_w6-qrNXTjjp9HilEmRFrkodxMTvS-5LYh7GNWq-Bd-YkcmnS7q-VpVhO6qJDOMC-QpfwBg5z6Ahlt7vaFLMp" alt="Albino Full Red BDS" class="w-20 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="1ced402c073f142b===../../images/guppy_full_red.jpg">
+        <div class="flex-1 flex flex-col gap-1">
+          <h2 class="font-title text-title-md text-light-on-surface">Albino Full Red BDS</h2>
+          <p class="font-mono text-mono-md text-light-primary tabular-nums">250.000đ</p>
+          <div class="flex items-center justify-between pt-1">
+            <span class="font-body text-body-md text-light-on-surface-variant">SL: 1 cặp</span>
+            <span class="font-mono text-body-md text-light-on-surface tabular-nums">250.000đ</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-gutter-md flex gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBKgEpjWFEC1Vo9esCVPLH26DrFOovPSNb527C_v1618szRATH2eDas9iKg5lY6qaXNNhCPPnFv34_oM7xwLcxX6Qyf9VZHyjMghDtSAW_KVdnkj-aNNMwhj_JgmyLFOnW19WU4iUaLjBW2B2nPAZNGPaLNn9FhBPZsrBA0ems4m_-AQ0MaqXWSo3hCIoGUZ2F-_INYk7nDxvptC5drjf6wo0Uqubz6gSnB6sBrWoisxdD5-x0cryUDcg" alt="Red Dragon Big Tail" class="w-20 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="3d1cad585dd73fe7===../../images/guppy_red_dragon.jpg">
+        <div class="flex-1 flex flex-col gap-1">
+          <h2 class="font-title text-title-md text-light-on-surface">Red Dragon Big Tail</h2>
+          <p class="font-mono text-mono-md text-light-primary tabular-nums">180.000đ</p>
+          <div class="flex items-center justify-between pt-1">
+            <span class="font-body text-body-md text-light-on-surface-variant">SL: 1 cặp</span>
+            <span class="font-mono text-body-md text-light-on-surface tabular-nums">180.000đ</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-light-surface rounded-xl border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+      <div class="flex justify-between font-body text-body-md text-light-on-surface-variant">
+        <span>Tạm tính</span>
+        <span class="font-mono tabular-nums">650.000đ</span>
+      </div>
+      <div class="flex justify-between font-body text-body-md text-light-on-surface-variant">
+        <span>Phí giao hỏa tốc</span>
+        <span class="font-mono tabular-nums">30.000đ</span>
+      </div>
+      <div class="border-t border-light-outline-variant pt-2 flex justify-between font-title text-title-lg text-light-on-surface">
+        <span>Tổng đơn hàng</span>
+        <span class="font-mono text-light-primary tabular-nums">680.000đ</span>
+      </div>
+    </div>
+  </main>
+
+  <div class="fixed bottom-0 inset-x-0 z-40 bg-light-surface border-t border-light-outline-variant px-gutter-md py-3 flex items-center gap-gutter-sm">
+    <a href="../products-mobile/SanPhamMobile.html" class="px-gutter-md py-3 rounded-full border border-light-outline-variant font-label text-label-lg text-light-on-surface">Mua tiếp</a>
+    <a href="../checkout-mobile/ThanhToanMobile.html" class="flex-1 text-center py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Thanh toán</a>
+  </div>
+
+
+
+</body></html>

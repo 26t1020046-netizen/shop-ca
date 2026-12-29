@@ -1,0 +1,247 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên Hệ – GUPPY WORLD</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b526daaa0b490138===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ocean-blue': '#087EBA',
+        'aqua-teal': '#14B8A6',
+        'deep-navy': '#12304A',
+        'pure-white': '#FFFFFF',
+        'soft-slate': '#F1F5F9',
+        'coral-orange': '#FB923C',
+        'light-primary': '#006495',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#CBE6FF',
+        'light-on-primary-container': '#001E30',
+        'light-secondary': '#006B5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B4FFF1',
+        'light-on-secondary-container': '#00201C',
+        'light-tertiary': '#B95F01',
+        'light-on-tertiary': '#070707',
+        'light-tertiary-container': '#FFEDE4',
+        'light-on-tertiary-container': '#301400',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#12304A',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface-variant': '#46617D',
+        'light-outline': '#7893B2',
+        'light-outline-variant': '#CBD5E1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-success': '#006B5F',
+        'light-on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Alata&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <a href="../home-desktop/TrangChu.html" class="flex items-center gap-gutter-sm shrink-0">
+        <svg class="w-11 h-11 shrink-0" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M22 24C26 17 34 14 42 15C44 20 44 28 42 33C34 34 26 31 22 24Z" fill="#087EBA"></path>
+          <path d="M25 24C29 19 35 17 41 18C42 22 42 26 41 30C35 31 29 29 25 24Z" fill="#14B8A6"></path>
+          <path d="M29 24C32 21 37 20 41 21C41.5 23 41.5 25 41 27C37 28 32 27 29 24Z" fill="#FB923C"></path>
+          <ellipse cx="15" cy="24" rx="10" ry="6" fill="#12304A"></ellipse>
+          <path d="M12 18C14 14 19 13 22 17" fill="#14B8A6"></path>
+          <circle cx="9.5" cy="22.5" r="1.5" fill="#FFFFFF"></circle>
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-deep-navy tracking-tight leading-none">GUPPY WORLD</span>
+          <span class="font-label text-label-sm text-light-secondary">THE WORLD OF GUPPY FISH</span>
+        </div>
+      </a>
+
+      <form class="flex-1 max-w-md hidden md:block">
+        <label class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant text-title-lg" aria-hidden="true">search</span>
+          <input type="search" placeholder="Tìm Blue Grass, Red Dragon, Full Red, phụ kiện..." class="w-full pl-11 pr-gutter-md py-2.5 rounded-full bg-light-surface-container border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:bg-light-surface focus:border-ocean-blue focus:ring-1 focus:ring-ocean-blue">
+        </label>
+      </form>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="#" class="px-gutter-md py-2 rounded-full text-label-lg font-label text-light-on-surface hover:bg-light-surface-container">Đăng nhập</a>
+        <a href="#" class="px-gutter-md py-2 rounded-full bg-light-surface-container text-label-lg font-label text-light-on-surface hover:bg-light-surface-container-high">Đăng ký</a>
+        <a href="../cart-desktop/GioHang.html" aria-label="Giỏ hàng có 3 sản phẩm" class="relative inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-ocean-blue">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <span>Giỏ hàng</span>
+          <span aria-hidden="true" class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-coral-orange text-deep-navy font-label text-label-sm tabular-nums">3</span>
+        </a>
+      </div>
+    </div>
+
+    <nav aria-label="Điều hướng chính" class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex items-center justify-between">
+        <ul class="flex items-center gap-gutter-xl">
+          <li><a href="../home-desktop/TrangChu.html" class="inline-flex items-center py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg">Trang chủ</a></li>
+          <li><a href="../products-desktop/SanPham.html" class="inline-flex items-center py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg">Sản phẩm</a></li>
+          <li><a href="../about-desktop/GioiThieu.html" class="inline-flex items-center py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg">Giới thiệu</a></li>
+          <li><a href="../contact-desktop/LienHe.html" aria-current="page" class="inline-flex items-center py-3 border-b-2 border-light-primary text-light-primary font-label text-label-lg">Liên hệ</a></li>
+        </ul>
+        <span class="font-body text-body-md text-light-on-surface-variant hidden lg:inline">Giao cá sống khỏe toàn quốc • Bảo hành 100%</span>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-gutter-xl">
+    <div class="mb-gutter-xl">
+      <h1 class="font-headline text-headline-lg text-light-on-surface">Liên Hệ GUPPY WORLD</h1>
+      <p class="font-body text-body-md text-light-on-surface-variant mt-1">Ghé thăm showroom hoặc gửi câu hỏi để được chuyên gia thủy sinh tư vấn nhanh nhất</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- THÔNG TIN & BẢN ĐỒ -->
+      <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+        <div class="bg-light-surface rounded-xl border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-title-lg text-light-primary mt-0.5" aria-hidden="true">location_on</span>
+            <div>
+              <h2 class="font-title text-title-md text-light-on-surface">Địa chỉ cửa hàng</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">248 Nguyễn Thị Minh Khai, P. Võ Thị Sáu, Quận 3, TP. Hồ Chí Minh</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-title-lg text-light-primary mt-0.5" aria-hidden="true">call</span>
+            <div>
+              <h2 class="font-title text-title-md text-light-on-surface">Hotline</h2>
+              <p class="font-mono text-mono-md text-light-primary tabular-nums">0909 868 686</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-title-lg text-light-primary mt-0.5" aria-hidden="true">mail</span>
+            <div>
+              <h2 class="font-title text-title-md text-light-on-surface">Email</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">hello@guppyworld.vn</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bản đồ trực quan -->
+        <div class="bg-light-surface rounded-xl border border-light-outline-variant overflow-hidden">
+          <div class="relative bg-light-primary-container/40 h-64 flex flex-col items-center justify-center p-gutter-lg text-center">
+            <div class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-md mb-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">location_on</span>
+            </div>
+            <p class="font-title text-title-md text-deep-navy">GUPPY WORLD Showroom</p>
+            <p class="font-body text-body-md text-light-on-surface-variant">248 Nguyễn Thị Minh Khai, Quận 3, TP.HCM</p>
+            <span class="mt-gutter-sm px-3 py-1 rounded-full bg-light-surface border border-light-outline-variant font-label text-label-sm text-light-primary">Mở cửa 08:30 – 21:00 mỗi ngày</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM LIÊN HỆ -->
+      <form class="lg:col-span-7 bg-light-surface rounded-xl border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-light-on-surface">Gửi Tin Nhắn Cho Chúng Tôi</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-light-on-surface">Họ và tên</span>
+            <input type="text" placeholder="Nhập họ tên của bạn" class="rounded-md border border-light-outline-variant px-gutter-md py-2.5 font-body text-body-md focus:border-ocean-blue focus:ring-1 focus:ring-ocean-blue">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-light-on-surface">Số điện thoại / Email</span>
+            <input type="text" placeholder="0909 xxx xxx hoặc email" class="rounded-md border border-light-outline-variant px-gutter-md py-2.5 font-body text-body-md focus:border-ocean-blue focus:ring-1 focus:ring-ocean-blue">
+          </label>
+        </div>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">Chủ đề cần hỗ trợ</span>
+          <select class="rounded-md border border-light-outline-variant px-gutter-md py-2.5 font-body text-body-md focus:border-ocean-blue focus:ring-1 focus:ring-ocean-blue">
+            <option>Tư vấn chọn dòng cá Guppy</option>
+            <option>Hỏi về đơn hàng &amp; vận chuyển</option>
+            <option>Hỗ trợ kỹ thuật nuôi cá &amp; xử lý nước</option>
+            <option>Hợp tác nhập sỉ trại cá</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">Nội dung tin nhắn</span>
+          <textarea rows="4" placeholder="Nhập câu hỏi hoặc yêu cầu của bạn..." class="rounded-md border border-light-outline-variant px-gutter-md py-2.5 font-body text-body-md focus:border-ocean-blue focus:ring-1 focus:ring-ocean-blue"></textarea>
+        </label>
+        <button type="button" class="self-start inline-flex items-center gap-gutter-sm px-gutter-xl py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-ocean-blue transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+          <span>Gửi tin nhắn</span>
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="bg-deep-navy text-pure-white mt-auto">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-lg flex flex-col md:flex-row items-center justify-between gap-gutter-md">
+      <span class="font-headline text-title-lg text-pure-white">GUPPY WORLD – THE WORLD OF GUPPY FISH</span>
+      <span class="font-body text-body-md text-soft-slate">248 Nguyễn Thị Minh Khai, Q.3, TP.HCM • Hotline: 0909 868 686</span>
+    </div>
+  </footer>
+
+
+
+</body></html>

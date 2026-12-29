@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sản Phẩm Cá Guppy – GUPPY WORLD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Alata&family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body min-h-screen flex flex-col pb-20 md:pb-0">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="md:hidden px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-1.5">
+        <svg class="w-8 h-8 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M22 24C26 17 34 14 42 15C44 20 44 28 42 33C34 34 26 31 22 24Z" fill="#087EBA" />
+          <path d="M25 24C29 19 35 17 41 18C42 22 42 26 41 30C35 31 29 29 25 24Z" fill="#14B8A6" />
+          <path d="M29 24C32 21 37 20 41 21C41.5 23 41.5 25 41 27C37 28 32 27 29 24Z" fill="#FB923C" />
+          <ellipse cx="15" cy="24" rx="10" ry="6" fill="#12304A" />
+          <circle cx="9.5" cy="22.5" r="1.5" fill="#FFFFFF" />
+        </svg>
+        <span class="font-headline text-base font-bold text-deep-navy">GUPPY WORLD</span>
+      </a>
+      <a href="gio-hang.html" aria-label="Giỏ hàng" class="relative w-9 h-9 rounded-full bg-light-primary text-white flex items-center justify-center">
+        <span class="material-symbols-outlined text-xl">shopping_bag</span>
+        <span data-cart-badge class="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-coral-orange text-deep-navy text-[11px] font-semibold flex items-center justify-center tabular-nums">3</span>
+      </a>
+    </div>
+
+    <div class="hidden md:block">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-6">
+        <a href="index.html" class="flex items-center gap-2 shrink-0">
+          <svg class="w-11 h-11 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M22 24C26 17 34 14 42 15C44 20 44 28 42 33C34 34 26 31 22 24Z" fill="#087EBA" />
+            <path d="M25 24C29 19 35 17 41 18C42 22 42 26 41 30C35 31 29 29 25 24Z" fill="#14B8A6" />
+            <path d="M29 24C32 21 37 20 41 21C41.5 23 41.5 25 41 27C37 28 32 27 29 24Z" fill="#FB923C" />
+            <ellipse cx="15" cy="24" rx="10" ry="6" fill="#12304A" />
+            <path d="M12 18C14 14 19 13 22 17" fill="#14B8A6" />
+            <circle cx="9.5" cy="22.5" r="1.5" fill="#FFFFFF" />
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-xl font-bold text-deep-navy tracking-tight leading-none">GUPPY WORLD</span>
+            <span class="font-label text-xs font-semibold text-light-secondary mt-0.5">THE WORLD OF GUPPY FISH</span>
+          </div>
+        </a>
+        <form data-gw-search-form class="flex-1 max-w-md">
+          <label class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant text-xl">search</span>
+            <input id="header-search-input" type="search" placeholder="Tìm Blue Grass, Red Dragon, Full Red, phụ kiện..." class="w-full pl-11 pr-4 py-2.5 rounded-full bg-light-surface-container border border-light-outline-variant text-sm focus:outline-none focus:bg-white focus:border-ocean-blue focus:ring-1 focus:ring-ocean-blue" />
+          </label>
+        </form>
+        <div class="flex items-center gap-2 shrink-0">
+          <div id="gw-auth-area" class="flex items-center gap-2"></div>
+          <a href="gio-hang.html" class="relative inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-light-primary text-white font-label font-semibold text-sm hover:bg-ocean-blue whitespace-nowrap">
+            <span class="material-symbols-outlined text-base">shopping_bag</span>
+            <span>Giỏ hàng</span>
+            <span data-cart-badge class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-coral-orange text-deep-navy text-xs font-semibold tabular-nums">3</span>
+          </a>
+        </div>
+      </div>
+      <nav aria-label="Điều hướng chính" class="border-t border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+          <ul class="flex items-center gap-8">
+            <li><a href="index.html" class="inline-flex items-center py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label font-semibold text-sm">Trang chủ</a></li>
+            <li><a href="san-pham.html" aria-current="page" class="inline-flex items-center py-3 border-b-2 border-light-primary text-light-primary font-label font-semibold text-sm">Sản phẩm</a></li>
+            <li><a href="gioi-thieu.html" class="inline-flex items-center py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label font-semibold text-sm">Giới thiệu</a></li>
+            <li><a href="lien-he.html" class="inline-flex items-center py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label font-semibold text-sm">Liên hệ</a></li>
+          </ul>
+          <span class="text-sm text-light-on-surface-variant hidden lg:inline">Giao cá sống khỏe toàn quốc • Bảo hành 100%</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 md:px-6 py-4 md:py-8">
+    <!-- Mobile Heading & Filter Chips -->
+    <div class="md:hidden flex flex-col gap-3 mb-4">
+      <h1 class="font-headline font-bold text-2xl text-deep-navy">Danh Sách Cá Guppy</h1>
+      <div id="mobile-chips" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+      <div class="grid grid-cols-2 gap-2">
+        <select id="price-mobile" class="rounded-full bg-white border border-light-outline-variant px-3 py-2 text-sm">
+          <option value="all">Tất cả mức giá</option>
+          <option value="under170">Dưới 170.000đ</option>
+          <option value="170to220">170.000đ – 220.000đ</option>
+          <option value="above220">Trên 220.000đ</option>
+        </select>
+        <select id="sort-mobile" class="rounded-full bg-white border border-light-outline-variant px-3 py-2 text-sm">
+          <option value="featured">Nổi bật nhất</option>
+          <option value="price-asc">Giá tăng dần</option>
+          <option value="price-desc">Giá giảm dần</option>
+          <option value="newest">Cá mới về</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Desktop Heading & Sort -->
+    <div class="hidden md:flex md:items-end justify-between gap-4 mb-8">
+      <div>
+        <h1 id="catalog-heading" class="font-headline font-bold text-3xl text-deep-navy">Bộ Sưu Tập Cá Bảy Màu Guppy</h1>
+        <p id="catalog-subtitle" class="text-sm text-light-on-surface-variant mt-1">Hiển thị 8 dòng cá thuần chủng đang sẵn sàng tại trại GUPPY WORLD</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <label for="sort-desktop" class="font-label font-semibold text-sm text-light-on-surface-variant">Sắp xếp:</label>
+        <select id="sort-desktop" class="rounded-full bg-white border border-light-outline-variant px-4 py-2 text-sm focus:outline-none focus:border-ocean-blue">
+          <option value="featured">Nổi bật nhất</option>
+          <option value="price-asc">Giá: Thấp đến cao</option>
+          <option value="price-desc">Giá: Cao đến thấp</option>
+          <option value="newest">Cá mới về</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Sidebar Filter -->
+      <aside class="hidden lg:flex lg:col-span-3 bg-white rounded-2xl border border-light-outline-variant p-6 flex-col gap-6">
+        <div>
+          <h2 class="font-title font-semibold text-base text-deep-navy mb-3">Phân loại dòng cá</h2>
+          <div id="strain-radios" class="flex flex-col gap-2 text-sm"></div>
+        </div>
+        <div class="border-t border-light-outline-variant pt-5">
+          <h2 class="font-title font-semibold text-base text-deep-navy mb-3">Khoảng giá</h2>
+          <div class="flex flex-col gap-2 text-sm">
+            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="price" value="all" checked class="accent-light-primary" /><span>Tất cả mức giá</span></label>
+            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="price" value="under170" class="accent-light-primary" /><span>Dưới 170.000đ</span></label>
+            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="price" value="170to220" class="accent-light-primary" /><span>170.000đ – 220.000đ</span></label>
+            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="price" value="above220" class="accent-light-primary" /><span>Trên 220.000đ</span></label>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Grid -->
+      <section class="lg:col-span-9">
+        <div id="catalog-grid" class="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6 items-stretch"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="bg-deep-navy text-white mt-auto hidden md:block">
+    <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col md:flex-row items-center justify-between gap-4">
+      <span class="font-headline text-lg font-bold">GUPPY WORLD – THE WORLD OF GUPPY FISH</span>
+      <span class="text-sm text-soft-slate">248 Nguyễn Thị Minh Khai, Q.3, TP.HCM • Hotline: 0909 868 686</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Nav -->
+  <nav aria-label="Điều hướng di động" class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-light-outline-variant grid grid-cols-5 py-2">
+    <a href="index.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant"><span class="material-symbols-outlined text-xl">home</span><span class="font-label text-[11px] font-semibold">Trang chủ</span></a>
+    <a href="san-pham.html" aria-current="page" class="flex flex-col items-center gap-0.5 text-light-primary"><span class="material-symbols-outlined text-xl">grid_view</span><span class="font-label text-[11px] font-semibold">Sản phẩm</span></a>
+    <a href="gio-hang.html" class="relative flex flex-col items-center gap-0.5 text-light-on-surface-variant"><span class="material-symbols-outlined text-xl">shopping_bag</span><span data-cart-badge class="absolute -top-0.5 right-4 min-w-4 h-4 px-1 rounded-full bg-coral-orange text-deep-navy text-[10px] font-semibold flex items-center justify-center tabular-nums">3</span><span class="font-label text-[11px] font-semibold">Giỏ hàng</span></a>
+    <a href="gioi-thieu.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant"><span class="material-symbols-outlined text-xl">storefront</span><span class="font-label text-[11px] font-semibold">Giới thiệu</span></a>
+    <a href="lien-he.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant"><span class="material-symbols-outlined text-xl">call</span><span class="font-label text-[11px] font-semibold">Liên hệ</span></a>
+  </nav>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    let selectedStrain = params.get('strain') || 'all';
+    let selectedPrice = 'all';
+    let sortMode = params.get('sort') || 'featured';
+    const searchQuery = (params.get('q') || '').trim();
+
+    if (searchQuery) {
+      const inp = document.getElementById('header-search-input');
+      if (inp) inp.value = searchQuery;
+    }
+
+    const strainOptions = [
+      { value: 'all', label: 'Tất cả dòng cá (8)', chip: 'Tất cả' },
+      { value: 'Blue Grass', label: 'Blue Grass', chip: 'Blue Grass' },
+      { value: 'Red Dragon', label: 'Red Dragon', chip: 'Red Dragon' },
+      { value: 'Yellow Cobra', label: 'Yellow Cobra', chip: 'Yellow Cobra' },
+      { value: 'Moscow Blue', label: 'Moscow Blue', chip: 'Moscow Blue' },
+      { value: 'Full Red', label: 'Full Red', chip: 'Full Red' },
+      { value: 'Koi Guppy', label: 'Koi Guppy', chip: 'Koi Guppy' },
+      { value: 'Dumbo Ear', label: 'Dumbo Ear', chip: 'Dumbo Ear' },
+      { value: 'Albino Guppy', label: 'Albino Guppy', chip: 'Albino' },
+      { value: 'accessory', label: 'Phụ kiện nuôi cá (3)', chip: 'Phụ kiện' },
+    ];
+
+    function renderFilters() {
+      document.getElementById('strain-radios').innerHTML = strainOptions
+        .map(
+          (o) =>
+            `<label class="flex items-center gap-2 cursor-pointer ${o.value === 'accessory' ? 'pt-2 border-t border-light-outline-variant/60' : ''}">` +
+            `<input type="radio" name="strain" value="${o.value}" ${selectedStrain === o.value ? 'checked' : ''} class="accent-light-primary" />` +
+            `<span>${o.label}</span></label>`
+        )
+        .join('');
+
+      document.getElementById('mobile-chips').innerHTML = strainOptions
+        .map(
+          (o) =>
+            `<button type="button" data-chip="${o.value}" class="shrink-0 px-3 py-1.5 rounded-full border text-xs font-label font-semibold ${
+              selectedStrain === o.value
+                ? 'bg-light-primary text-white border-light-primary'
+                : 'bg-white border-light-outline-variant text-deep-navy'
+            }">${o.chip}</button>`
+        )
+        .join('');
+
+      document.querySelectorAll('input[name="strain"]').forEach((el) => {
+        el.addEventListener('change', () => {
+          selectedStrain = el.value;
+          renderFilters();
+          renderProducts();
+        });
+      });
+
+      document.querySelectorAll('[data-chip]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedStrain = btn.dataset.chip;
+          renderFilters();
+          renderProducts();
+        });
+      });
+    }
+
+    function renderProducts() {
+      let pool;
+      if (selectedStrain === 'accessory') {
+        pool = window.GW_PRODUCTS.filter((p) => p.category === 'accessory');
+      } else if (searchQuery || sortMode === 'newest') {
+        pool = [...window.GW_PRODUCTS];
+      } else {
+        pool = window.GW_CORE_IDS.map((id) => window.GW_PRODUCTS.find((p) => p.id === id)).filter(Boolean);
+      }
+
+      let filtered = pool.filter((p) => {
+        if (selectedStrain !== 'all' && selectedStrain !== 'accessory' && p.strain !== selectedStrain) return false;
+        if (searchQuery) {
+          const hay = (p.name + ' ' + p.strain + ' ' + p.description).toLowerCase();
+          if (!hay.includes(searchQuery.toLowerCase())) return false;
+        }
+        if (selectedPrice === 'under170' && p.price >= 170000) return false;
+        if (selectedPrice === '170to220' && (p.price < 170000 || p.price > 220000)) return false;
+        if (selectedPrice === 'above220' && p.price <= 220000) return false;
+        return true;
+      });
+
+      if (sortMode === 'price-asc') filtered.sort((a, b) => a.price - b.price);
+      else if (sortMode === 'price-desc') filtered.sort((a, b) => b.price - a.price);
+      else if (sortMode === 'newest') filtered.sort((a, b) => Number(!!b.isNewArrival) - Number(!!a.isNewArrival));
+
+      document.getElementById('catalog-heading').textContent =
+        selectedStrain === 'accessory' ? 'Phụ Kiện Nuôi Cá Guppy' : 'Bộ Sưu Tập Cá Bảy Màu Guppy';
+      document.getElementById('catalog-subtitle').textContent = searchQuery
+        ? `Tìm thấy ${filtered.length} sản phẩm cho "${searchQuery}"`
+        : `Hiển thị ${filtered.length} sản phẩm đang sẵn sàng tại trại GUPPY WORLD`;
+
+      const grid = document.getElementById('catalog-grid');
+      if (filtered.length === 0) {
+        grid.innerHTML =
+          '<div class="col-span-full bg-white rounded-2xl border border-light-outline-variant p-8 text-center">' +
+          '<p class="font-title font-semibold text-lg text-deep-navy">Không tìm thấy sản phẩm phù hợp</p>' +
+          '<p class="text-sm text-light-on-surface-variant mt-1">Hãy thử chọn dòng cá hoặc khoảng giá khác nhé.</p>' +
+          '<a href="san-pham.html" class="inline-flex mt-4 px-5 py-2.5 rounded-full bg-light-primary text-white text-sm font-label font-semibold">Xem tất cả</a>' +
+          '</div>';
+        return;
+      }
+
+      grid.innerHTML = filtered
+        .map(
+          (p) =>
+            `<article class="card-hover bg-white rounded-2xl border border-light-outline-variant p-2.5 md:p-4 flex flex-col gap-2 md:gap-4 h-full">` +
+            `<a href="chi-tiet-san-pham.html?id=${p.id}" class="overflow-hidden rounded-xl aspect-[4/3] bg-light-surface-container block">` +
+            `<img src="${p.image}" alt="${p.name}" referrerpolicy="no-referrer" class="w-full h-full object-cover" /></a>` +
+            `<div class="flex flex-col gap-0.5">` +
+            `<span class="hidden md:block font-label font-semibold text-xs text-light-secondary">${p.strain}</span>` +
+            `<h2 class="font-title font-semibold text-sm md:text-lg text-deep-navy line-clamp-2">${p.shortName}</h2>` +
+            `<p class="font-mono text-sm text-light-primary tabular-nums">${window.formatVND(p.price)}<span class="hidden md:inline"> / ${p.unit}</span></p>` +
+            `</div>` +
+            `<div class="mt-auto pt-1"><a href="chi-tiet-san-pham.html?id=${p.id}" class="w-full inline-flex items-center justify-center py-2 md:py-2.5 rounded-full bg-light-primary text-white font-label font-semibold text-xs md:text-sm hover:bg-ocean-blue">Xem chi tiết</a></div>` +
+            `</article>`
+        )
+        .join('');
+    }
+
+    document.querySelectorAll('input[name="price"]').forEach((el) => {
+      el.addEventListener('change', () => {
+        selectedPrice = el.value;
+        document.getElementById('price-mobile').value = selectedPrice;
+        renderProducts();
+      });
+    });
+    document.getElementById('price-mobile').addEventListener('change', (e) => {
+      selectedPrice = e.target.value;
+      renderProducts();
+    });
+    document.getElementById('sort-desktop').value = sortMode;
+    document.getElementById('sort-mobile').value = sortMode;
+    document.getElementById('sort-desktop').addEventListener('change', (e) => {
+      sortMode = e.target.value;
+      document.getElementById('sort-mobile').value = sortMode;
+      renderProducts();
+    });
+    document.getElementById('sort-mobile').addEventListener('change', (e) => {
+      sortMode = e.target.value;
+      document.getElementById('sort-desktop').value = sortMode;
+      renderProducts();
+    });
+
+    renderFilters();
+    renderProducts();
+  </script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thanh Toán – GUPPY WORLD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Alata&family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body min-h-screen flex flex-col pb-24 md:pb-0">
+
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 py-3 md:py-4 flex items-center justify-between">
+      <a href="index.html" class="hidden md:flex items-center gap-2">
+        <svg class="w-11 h-11 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M22 24C26 17 34 14 42 15C44 20 44 28 42 33C34 34 26 31 22 24Z" fill="#087EBA" />
+          <path d="M25 24C29 19 35 17 41 18C42 22 42 26 41 30C35 31 29 29 25 24Z" fill="#14B8A6" />
+          <path d="M29 24C32 21 37 20 41 21C41.5 23 41.5 25 41 27C37 28 32 27 29 24Z" fill="#FB923C" />
+          <ellipse cx="15" cy="24" rx="10" ry="6" fill="#12304A" />
+          <path d="M12 18C14 14 19 13 22 17" fill="#14B8A6" />
+          <circle cx="9.5" cy="22.5" r="1.5" fill="#FFFFFF" />
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-headline text-xl font-bold text-deep-navy leading-none">GUPPY WORLD</span>
+          <span class="font-label text-xs font-semibold text-light-secondary mt-0.5">THE WORLD OF GUPPY FISH</span>
+        </div>
+      </a>
+      <a href="gio-hang.html" class="inline-flex items-center gap-1 font-label font-semibold text-sm text-deep-navy md:text-light-primary hover:underline">
+        <span class="material-symbols-outlined text-lg">arrow_back</span>
+        <span class="md:hidden">Thanh toán</span>
+        <span class="hidden md:inline">Quay lại giỏ hàng</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 md:px-6 py-4 md:py-8">
+    <div id="checkout-success" hidden class="max-w-2xl mx-auto bg-white rounded-3xl border border-light-outline-variant p-6 md:p-10 flex flex-col gap-5 text-center items-center">
+      <div class="w-14 h-14 rounded-full bg-light-secondary-container text-light-secondary flex items-center justify-center">
+        <span class="material-symbols-outlined text-3xl">check_circle</span>
+      </div>
+      <h1 class="font-headline font-bold text-2xl md:text-3xl text-deep-navy">Đặt Hàng Thành Công!</h1>
+      <p id="co-success-desc" class="text-sm text-light-on-surface-variant max-w-md"></p>
+      <p id="co-order-code" class="font-mono font-semibold text-base text-light-primary tabular-nums"></p>
+      <div class="flex flex-col sm:flex-row gap-3 w-full max-w-sm pt-2">
+        <a href="index.html" class="flex-1 py-3 rounded-full bg-light-primary text-white font-label font-semibold text-sm">Về trang chủ</a>
+        <a href="san-pham.html" class="flex-1 py-3 rounded-full border border-light-outline-variant font-label font-semibold text-sm text-deep-navy">Mua thêm</a>
+      </div>
+    </div>
+
+    <div id="checkout-form-wrap">
+      <h1 class="hidden md:block font-headline font-bold text-3xl text-deep-navy mb-8">Thanh Toán Đơn Hàng</h1>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+        <form id="checkout-form" class="lg:col-span-7 flex flex-col gap-5">
+          <section class="bg-white rounded-3xl border border-light-outline-variant p-5 md:p-8 flex flex-col gap-4">
+            <h2 class="font-headline font-bold text-xl md:text-2xl text-deep-navy">Thông Tin Giao Hàng</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1">
+                <span class="font-label font-semibold text-sm">Họ và tên</span>
+                <input id="co-name" type="text" placeholder="Nguyễn Minh Tuấn" class="rounded-xl border border-light-outline-variant px-4 py-2.5 text-sm focus:outline-none focus:border-ocean-blue" />
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="font-label font-semibold text-sm">Số điện thoại</span>
+                <input id="co-phone" type="tel" inputmode="numeric" placeholder="0909 123 456" class="rounded-xl border border-light-outline-variant px-4 py-2.5 text-sm focus:outline-none focus:border-ocean-blue" />
+              </label>
+            </div>
+            <label class="flex flex-col gap-1">
+              <span class="font-label font-semibold text-sm">Địa chỉ nhận cá chi tiết</span>
+              <input id="co-address" type="text" placeholder="Số nhà, tên đường, phường/xã, quận/huyện, tỉnh/thành phố" class="rounded-xl border border-light-outline-variant px-4 py-2.5 text-sm focus:outline-none focus:border-ocean-blue" />
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label font-semibold text-sm">Ghi chú giao hàng (tùy chọn)</span>
+              <textarea id="co-note" rows="2" placeholder="Ví dụ: Giao giờ hành chính, gọi trước 15 phút" class="rounded-xl border border-light-outline-variant px-4 py-2.5 text-sm focus:outline-none focus:border-ocean-blue"></textarea>
+            </label>
+          </section>
+
+          <section class="bg-white rounded-3xl border border-light-outline-variant p-5 md:p-8 flex flex-col gap-4">
+            <h2 class="font-headline font-bold text-xl md:text-2xl text-deep-navy">Phương Thức Thanh Toán</h2>
+            <div class="flex flex-col gap-2.5">
+              <label class="flex items-center gap-3 p-4 rounded-2xl border-2 border-light-primary bg-light-primary-container/30 cursor-pointer" data-pay-card="cod">
+                <input type="radio" name="payment" value="cod" checked class="accent-light-primary" />
+                <div>
+                  <span class="block font-title font-semibold text-sm md:text-base text-deep-navy">Thanh toán khi nhận cá (COD)</span>
+                  <span class="text-xs md:text-sm text-light-on-surface-variant">Kiểm tra cá khỏe mạnh trước khi thanh toán cho shipper</span>
+                </div>
+              </label>
+              <label class="flex items-center gap-3 p-4 rounded-2xl border border-light-outline-variant bg-white cursor-pointer" data-pay-card="vietqr">
+                <input type="radio" name="payment" value="vietqr" class="accent-light-primary" />
+                <div>
+                  <span class="block font-title font-semibold text-sm md:text-base text-deep-navy">Chuyển khoản ngân hàng (VietQR)</span>
+                  <span class="text-xs md:text-sm text-light-on-surface-variant">Quét mã QR xác nhận đơn hàng tức thì</span>
+                </div>
+              </label>
+              <label class="flex items-center gap-3 p-4 rounded-2xl border border-light-outline-variant bg-white cursor-pointer" data-pay-card="ewallet">
+                <input type="radio" name="payment" value="ewallet" class="accent-light-primary" />
+                <div>
+                  <span class="block font-title font-semibold text-sm md:text-base text-deep-navy">Ví điện tử MoMo / VNPay</span>
+                  <span class="text-xs md:text-sm text-light-on-surface-variant">Thanh toán nhanh chóng, an toàn</span>
+                </div>
+              </label>
+            </div>
+            <div id="vietqr-info" hidden class="rounded-2xl bg-light-surface-container p-4 text-sm flex flex-col gap-1">
+              <p class="font-title font-semibold text-deep-navy">Thông tin chuyển khoản VietQR</p>
+              <p>Ngân hàng: <strong>Vietcombank – CN TP.HCM</strong></p>
+              <p>Số tài khoản: <span class="font-mono font-semibold tabular-nums">0071 0086 8686 8</span></p>
+              <p>Chủ tài khoản: <strong>CONG TY GUPPY WORLD</strong></p>
+            </div>
+            <p id="co-error" hidden class="text-sm text-light-error"></p>
+          </section>
+        </form>
+
+        <aside class="lg:col-span-5 bg-white rounded-3xl border border-light-outline-variant p-5 md:p-8 flex flex-col gap-4">
+          <h2 class="hidden md:block font-headline font-bold text-2xl text-deep-navy">Thông Tin Đơn Hàng</h2>
+          <div id="co-items" class="hidden md:block divide-y divide-light-outline-variant"></div>
+          <div class="md:border-t border-light-outline-variant md:pt-4 flex flex-col gap-1.5 text-sm">
+            <div class="hidden md:flex justify-between text-light-on-surface-variant"><span>Tạm tính</span><span id="co-subtotal" class="font-mono tabular-nums"></span></div>
+            <div class="hidden md:flex justify-between text-light-on-surface-variant"><span>Phí giao hàng hỏa tốc</span><span id="co-shipping" class="font-mono tabular-nums"></span></div>
+            <div class="flex justify-between items-center md:pt-2 font-title font-semibold text-base md:text-lg text-deep-navy">
+              <span class="md:hidden">Tổng đơn hàng (<span data-cart-count-text>0</span> sản phẩm)</span>
+              <span class="hidden md:inline">Tổng thanh toán</span>
+              <span id="co-total" class="font-mono text-xl md:text-2xl text-light-primary tabular-nums"></span>
+            </div>
+          </div>
+          <button type="button" id="co-submit-desktop" class="hidden md:inline-flex mt-2 w-full items-center justify-center gap-2 py-3.5 rounded-full bg-light-primary text-white font-label font-semibold text-sm hover:bg-ocean-blue">
+            <span class="material-symbols-outlined text-base">check_circle</span>
+            <span>Xác nhận đặt hàng</span>
+          </button>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div id="co-mobile-bar" class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-light-outline-variant px-4 py-3">
+    <button type="button" id="co-submit-mobile" class="w-full py-3 rounded-full bg-light-primary text-white font-label font-semibold text-sm">Xác nhận đặt hàng</button>
+  </div>
+
+  <footer class="bg-deep-navy text-white mt-auto hidden md:block">
+    <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <span class="font-headline text-lg font-bold">GUPPY WORLD – THE WORLD OF GUPPY FISH</span>
+      <span class="text-sm text-soft-slate">Bảo hành cá sống khỏe 100% khi giao nhận • Hotline: 0909 868 686</span>
+    </div>
+  </footer>
+
+  <script>
+    const cart = window.gwGetCart();
+    const user = window.gwGetUser();
+    if (user && user.name) document.getElementById('co-name').value = user.name;
+
+    const subtotal = cart.reduce((s, i) => s + i.price * i.quantity, 0);
+    const shipping = cart.length > 0 ? window.GW_SHIPPING_FEE : 0;
+
+    document.getElementById('co-items').innerHTML = cart
+      .map(
+        (i) =>
+          `<div class="py-3 flex items-center justify-between gap-3">` +
+          `<div class="flex items-center gap-3 min-w-0"><img src="${i.image}" alt="${i.name}" referrerpolicy="no-referrer" class="w-12 h-12 rounded-xl object-cover shrink-0" />` +
+          `<div class="min-w-0"><p class="font-title font-semibold text-sm text-deep-navy truncate">${i.name}</p>` +
+          `<p class="text-xs text-light-on-surface-variant">SL: ${i.quantity} ${i.unitLabel}</p></div></div>` +
+          `<span class="font-mono text-sm tabular-nums shrink-0">${window.formatVND(i.price * i.quantity)}</span></div>`
+      )
+      .join('');
+
+    document.getElementById('co-subtotal').textContent = window.formatVND(subtotal);
+    document.getElementById('co-shipping').textContent = window.formatVND(shipping);
+    document.getElementById('co-total').textContent = window.formatVND(subtotal + shipping);
+
+    document.querySelectorAll('input[name="payment"]').forEach((r) => {
+      r.addEventListener('change', () => {
+        document.querySelectorAll('[data-pay-card]').forEach((card) => {
+          const active = card.dataset.payCard === r.value;
+          card.className = active
+            ? 'flex items-center gap-3 p-4 rounded-2xl border-2 border-light-primary bg-light-primary-container/30 cursor-pointer'
+            : 'flex items-center gap-3 p-4 rounded-2xl border border-light-outline-variant bg-white cursor-pointer';
+        });
+        document.getElementById('vietqr-info').hidden = r.value !== 'vietqr';
+      });
+    });
+
+    function submitOrder() {
+      const name = document.getElementById('co-name').value.trim();
+      const phone = document.getElementById('co-phone').value.trim();
+      const address = document.getElementById('co-address').value.trim();
+      const err = document.getElementById('co-error');
+
+      if (cart.length === 0) {
+        err.textContent = 'Giỏ hàng đang trống. Vui lòng chọn sản phẩm trước.';
+        err.hidden = false;
+        return;
+      }
+      if (!name || !phone || !address) {
+        err.textContent = 'Vui lòng nhập đầy đủ họ tên, số điện thoại và địa chỉ nhận cá.';
+        err.hidden = false;
+        return;
+      }
+
+      err.hidden = true;
+      const code = 'GW-' + Math.floor(100000 + Math.random() * 900000);
+      window.gwSaveCart([]);
+      document.getElementById('checkout-form-wrap').hidden = true;
+      document.getElementById('co-mobile-bar').hidden = true;
+      document.getElementById('co-success-desc').textContent =
+        'Cảm ơn ' + name + ' đã đặt cá tại GUPPY WORLD. Chúng tôi sẽ gọi xác nhận qua số ' + phone + ' và giao hàng đến ' + address + '.';
+      document.getElementById('co-order-code').textContent = 'Mã đơn hàng: ' + code;
+      document.getElementById('checkout-success').hidden = false;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.getElementById('co-submit-desktop').addEventListener('click', submitOrder);
+    document.getElementById('co-submit-mobile').addEventListener('click', submitOrder);
+  </script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giới Thiệu – GUPPY WORLD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Alata&family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body min-h-screen flex flex-col pb-20 md:pb-0">
+
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="md:hidden px-4 py-3 flex items-center justify-between">
+      <span class="font-headline font-bold text-base text-deep-navy">Về GUPPY WORLD</span>
+      <a href="gio-hang.html" aria-label="Giỏ hàng" class="relative w-9 h-9 rounded-full bg-light-primary text-white flex items-center justify-center">
+        <span class="material-symbols-outlined text-xl">shopping_bag</span>
+        <span data-cart-badge class="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-coral-orange text-deep-navy text-[11px] font-semibold flex items-center justify-center tabular-nums">3</span>
+      </a>
+    </div>
+
+    <div class="hidden md:block">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-6">
+        <a href="index.html" class="flex items-center gap-2 shrink-0">
+          <svg class="w-11 h-11 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M22 24C26 17 34 14 42 15C44 20 44 28 42 33C34 34 26 31 22 24Z" fill="#087EBA" />
+            <path d="M25 24C29 19 35 17 41 18C42 22 42 26 41 30C35 31 29 29 25 24Z" fill="#14B8A6" />
+            <path d="M29 24C32 21 37 20 41 21C41.5 23 41.5 25 41 27C37 28 32 27 29 24Z" fill="#FB923C" />
+            <ellipse cx="15" cy="24" rx="10" ry="6" fill="#12304A" />
+            <path d="M12 18C14 14 19 13 22 17" fill="#14B8A6" />
+            <circle cx="9.5" cy="22.5" r="1.5" fill="#FFFFFF" />
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-xl font-bold text-deep-navy leading-none">GUPPY WORLD</span>
+            <span class="font-label text-xs font-semibold text-light-secondary mt-0.5">THE WORLD OF GUPPY FISH</span>
+          </div>
+        </a>
+        <form data-gw-search-form class="flex-1 max-w-md">
+          <label class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant text-xl">search</span>
+            <input type="search" placeholder="Tìm Blue Grass, Red Dragon, Full Red, phụ kiện..." class="w-full pl-11 pr-4 py-2.5 rounded-full bg-light-surface-container border border-light-outline-variant text-sm focus:outline-none focus:bg-white focus:border-ocean-blue" />
+          </label>
+        </form>
+        <div class="flex items-center gap-2 shrink-0">
+          <div id="gw-auth-area" class="flex items-center gap-2"></div>
+          <a href="gio-hang.html" class="relative inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-light-primary text-white font-label font-semibold text-sm hover:bg-ocean-blue whitespace-nowrap">
+            <span class="material-symbols-outlined text-base">shopping_bag</span>
+            <span>Giỏ hàng</span>
+            <span data-cart-badge class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-coral-orange text-deep-navy text-xs font-semibold tabular-nums">3</span>
+          </a>
+        </div>
+      </div>
+      <nav class="border-t border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+          <ul class="flex items-center gap-8">
+            <li><a href="index.html" class="inline-flex items-center py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-deep-navy font-label font-semibold text-sm">Trang chủ</a></li>
+            <li><a href="san-pham.html" class="inline-flex items-center py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-deep-navy font-label font-semibold text-sm">Sản phẩm</a></li>
+            <li><a href="gioi-thieu.html" aria-current="page" class="inline-flex items-center py-3 border-b-2 border-light-primary text-light-primary font-label font-semibold text-sm">Giới thiệu</a></li>
+            <li><a href="lien-he.html" class="inline-flex items-center py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-deep-navy font-label font-semibold text-sm">Liên hệ</a></li>
+          </ul>
+          <span class="text-sm text-light-on-surface-variant hidden lg:inline">Giao cá sống khỏe toàn quốc • Bảo hành 100%</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section class="max-w-7xl mx-auto px-4 md:px-6 py-4 md:py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+      <div class="lg:col-span-6 flex flex-col gap-3 md:gap-4 order-2 lg:order-1">
+        <span class="hidden md:inline-flex self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label font-semibold text-xs">Về GUPPY WORLD</span>
+        <h1 class="font-headline font-bold text-2xl md:text-5xl text-deep-navy leading-tight">Thế Giới Cá Bảy Màu Thuần Chủng Dành Cho Người Đam Mê</h1>
+        <p class="text-sm md:text-base text-light-on-surface-variant">Thành lập từ niềm đam mê thủy sinh năm 2020, GUPPY WORLD – THE WORLD OF GUPPY FISH là không gian kết nối cộng đồng yêu cá bảy màu với những dòng giống chuẩn mực, khỏe mạnh và rực rỡ nhất.</p>
+      </div>
+      <div class="lg:col-span-6 order-1 lg:order-2">
+        <div class="rounded-3xl overflow-hidden border border-light-outline-variant shadow-sm bg-white">
+          <img src="assets/images/hero-banner.jpg" alt="Không gian cửa hàng và hệ thống hồ cá Guppy tại GUPPY WORLD" class="w-full aspect-video object-cover" />
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white border-y border-light-outline-variant py-10 md:py-14">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div class="flex flex-col gap-3">
+          <h2 class="font-headline font-bold text-2xl md:text-3xl text-deep-navy">Câu Chuyện Thương Hiệu</h2>
+          <p class="text-sm text-light-on-surface-variant">Bắt đầu từ một phòng nuôi nhỏ với 12 hồ kính tại Quận 3, đội ngũ kỹ thuật của GUPPY WORLD đã dành hơn 6 năm nghiên cứu nguồn gen thuần chủng từ các trại cá danh tiếng tại Thái Lan, Nhật Bản và Đài Loan.</p>
+          <p class="text-sm text-light-on-surface-variant">Mỗi chú cá trước khi xuất trại đều trải qua quy trình dưỡng nước sạch 14 ngày, kiểm tra tỉ lệ vây đuôi, độ ổn định màu sắc và khả năng thích nghi với môi trường nước máy đã khử clo tại Việt Nam.</p>
+        </div>
+        <div class="grid grid-cols-2 gap-3 md:gap-4">
+          <div class="bg-light-surface-container rounded-2xl p-5"><span class="font-headline font-bold text-3xl text-light-primary tabular-nums">120+</span><p class="text-sm text-light-on-surface-variant mt-1">Hồ kính dưỡng cá chuẩn vi sinh</p></div>
+          <div class="bg-light-surface-container rounded-2xl p-5"><span class="font-headline font-bold text-3xl text-light-primary tabular-nums">20+</span><p class="text-sm text-light-on-surface-variant mt-1">Dòng Guppy thuần chủng chọn lọc</p></div>
+          <div class="bg-light-surface-container rounded-2xl p-5"><span class="font-headline font-bold text-3xl text-light-primary tabular-nums">99.4%</span><p class="text-sm text-light-on-surface-variant mt-1">Tỉ lệ cá sống khỏe khi giao tỉnh</p></div>
+          <div class="bg-light-surface-container rounded-2xl p-5"><span class="font-headline font-bold text-3xl text-light-primary tabular-nums">15.000+</span><p class="text-sm text-light-on-surface-variant mt-1">Người chơi cá cảnh tin tưởng</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 md:px-6 py-10 md:py-14">
+      <h2 class="font-headline font-bold text-2xl md:text-3xl text-deep-navy mb-6">Cam Kết Chất Lượng Từ GUPPY WORLD</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
+        <article class="bg-white rounded-2xl border border-light-outline-variant p-6 flex flex-col gap-2">
+          <span class="material-symbols-outlined text-3xl text-light-primary">verified</span>
+          <h3 class="font-title font-semibold text-lg text-deep-navy">100% Cá Thuần Chủng</h3>
+          <p class="text-sm text-light-on-surface-variant">Cam kết đúng dòng, đúng gen, cá sinh sản ra đời con giữ chuẩn màu và form vây.</p>
+        </article>
+        <article class="bg-white rounded-2xl border border-light-outline-variant p-6 flex flex-col gap-2">
+          <span class="material-symbols-outlined text-3xl text-light-secondary">health_and_safety</span>
+          <h3 class="font-title font-semibold text-lg text-deep-navy">Bảo Hành Sống Khỏe</h3>
+          <p class="text-sm text-light-on-surface-variant">Đóng gói túi oxy y tế và thùng cách nhiệt. Hoàn tiền 100% nếu cá gặp sự cố vận chuyển.</p>
+        </article>
+        <article class="bg-white rounded-2xl border border-light-outline-variant p-6 flex flex-col gap-2">
+          <span class="material-symbols-outlined text-3xl text-light-primary">support_agent</span>
+          <h3 class="font-title font-semibold text-lg text-deep-navy">Tư Vấn Kỹ Thuật Trọn Đời</h3>
+          <p class="text-sm text-light-on-surface-variant">Hướng dẫn xử lý nước, chọn lọc thức ăn và chăm sóc cá bột 24/7 cùng chuyên gia.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-deep-navy text-white mt-auto hidden md:block">
+    <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col md:flex-row items-center justify-between gap-4">
+      <span class="font-headline text-lg font-bold">GUPPY WORLD – THE WORLD OF GUPPY FISH</span>
+      <span class="text-sm text-soft-slate">248 Nguyễn Thị Minh Khai, Q.3, TP.HCM • Hotline: 0909 868 686</span>
+    </div>
+  </footer>
+
+  <nav aria-label="Điều hướng di động" class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-light-outline-variant grid grid-cols-5 py-2">
+    <a href="index.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant"><span class="material-symbols-outlined text-xl">home</span><span class="font-label text-[11px] font-semibold">Trang chủ</span></a>
+    <a href="san-pham.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant"><span class="material-symbols-outlined text-xl">grid_view</span><span class="font-label text-[11px] font-semibold">Sản phẩm</span></a>
+    <a href="gio-hang.html" class="relative flex flex-col items-center gap-0.5 text-light-on-surface-variant"><span class="material-symbols-outlined text-xl">shopping_bag</span><span data-cart-badge class="absolute -top-0.5 right-4 min-w-4 h-4 px-1 rounded-full bg-coral-orange text-deep-navy text-[10px] font-semibold flex items-center justify-center tabular-nums">3</span><span class="font-label text-[11px] font-semibold">Giỏ hàng</span></a>
+    <a href="gioi-thieu.html" aria-current="page" class="flex flex-col items-center gap-0.5 text-light-primary"><span class="material-symbols-outlined text-xl">storefront</span><span class="font-label text-[11px] font-semibold">Giới thiệu</span></a>
+    <a href="lien-he.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant"><span class="material-symbols-outlined text-xl">call</span><span class="font-label text-[11px] font-semibold">Liên hệ</span></a>
+  </nav>
+</body>
+</html>

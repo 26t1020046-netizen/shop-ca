@@ -1,0 +1,6 @@
+{
+  "name": "GUPPY WORLD – Thế Giới Cá Bảy Màu Thuần Chủng",
+  "description": "Cửa hàng cá bảy màu Guppy thuần chủng và phụ kiện thủy sinh chuyên nghiệp. Giao cá sống khỏe toàn quốc, bảo hành 100%.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
